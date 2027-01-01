@@ -331,7 +331,7 @@ impl SaveSnapshot {
             ));
         }
         let mut runs = Vec::with_capacity(raw.len() / 4);
-        for chunk in raw.chunks_exact(4) {
+        for chunk in raw.as_chunks::<4>().0 {
             let bid = u16::from_le_bytes([chunk[0], chunk[1]]);
             let len = u16::from_le_bytes([chunk[2], chunk[3]]);
             runs.push((bid, len));

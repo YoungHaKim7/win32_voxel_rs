@@ -9,10 +9,10 @@ license.workspace = true
 workspace = true
 
 [features]
-tracy = ["common-base/tracy", "tracing-tracy"]
+tracy = ["dep:common-base", "common-base/tracy", "tracing-tracy"]
 
 [dependencies]
-common-base = { package = "veloren-common-base", path = "../base" }
+common-base = { package = "veloren-common-base", path = "../base", optional = true }
 
 # Logging
 termcolor = "1.1"

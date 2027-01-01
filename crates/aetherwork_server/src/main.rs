@@ -1078,7 +1078,7 @@ fn evict_distant_server_chunks(
 /// Outbound frame queued for a client writer thread (either structured or pre-serialized JSON).
 #[derive(Clone)]
 enum OutboundFrame {
-    Message(ServerMessage),
+    Message(Box<ServerMessage>),
     PreSerialized(Arc<Vec<u8>>),
 }
 
@@ -1155,7 +1155,7 @@ impl ClientStreamState {
 
     #[inline]
     fn try_send_msg(&self, msg: ServerMessage) -> bool {
-        self.tx.try_send(OutboundFrame::Message(msg)).is_ok()
+        self.tx.try_send(OutboundFrame::Message(Box::new(msg))).is_ok()
     }
 
     #[inline]
@@ -1455,6 +1455,7 @@ fn schedule_predictive_run_ahead(
 }
 
 /// Events forwarded from per-client TCP reader threads to the main simulation loop.
+#[allow(clippy::enum_variant_names)]
 enum NetEvent {
     /// A new TCP client completed setup with its outbound writer channel `tx`.
     ClientConnected {
@@ -1549,7 +1550,11 @@ fn hex_decode_32(raw: &str) -> Option<[u8; 32]> {
     Some(out)
 }
 
-fn write_file_atomic(path: &Path, bytes: &[u8], owner_only: bool) -> std::io::Result<()> {
+fn write_file_atomic(
+    path: &Path,
+    bytes: &[u8],
+    #[allow(unused_variables)] owner_only: bool,
+) -> std::io::Result<()> {
     use std::io::Write;
     let parent = path
         .parent()
@@ -2474,7 +2479,7 @@ fn prime_world_chunks(engine: &mut SimulationEngine, target_chunks: usize) -> us
         .unwrap_or(2)
         .clamp(1, 8)
         .min(missing.len());
-    let chunk_size = (missing.len() + workers - 1) / workers;
+    let chunk_size = missing.len().div_ceil(workers);
     let generated: Vec<((i32, i32), VoxelChunk)> = thread::scope(|s| {
         let mut handles = Vec::with_capacity(workers);
         for slice in missing.chunks(chunk_size) {
@@ -4586,7 +4591,7 @@ mod tests {
 
     fn recv_server_msg(rx: &Receiver<OutboundFrame>) -> Option<ServerMessage> {
         match rx.try_recv().ok()? {
-            OutboundFrame::Message(msg) => Some(msg),
+            OutboundFrame::Message(msg) => Some(*msg),
             OutboundFrame::PreSerialized(bytes) => serde_json::from_slice(&bytes).ok(),
         }
     }

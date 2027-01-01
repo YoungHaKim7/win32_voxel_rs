@@ -1,0 +1,5 @@
+# Carried from Veloren's clippy.toml so upstream Veloren crates and our lifted
+# geometry/meshing code do not trip false-positive threshold lints.
+too-many-arguments-threshold = 15
+single-char-binding-names-threshold = 8
+type-complexity-threshold = 750
