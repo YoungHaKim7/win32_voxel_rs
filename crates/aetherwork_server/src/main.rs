@@ -1155,7 +1155,9 @@ impl ClientStreamState {
 
     #[inline]
     fn try_send_msg(&self, msg: ServerMessage) -> bool {
-        self.tx.try_send(OutboundFrame::Message(Box::new(msg))).is_ok()
+        self.tx
+            .try_send(OutboundFrame::Message(Box::new(msg)))
+            .is_ok()
     }
 
     #[inline]

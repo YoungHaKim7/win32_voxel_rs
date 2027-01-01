@@ -3735,9 +3735,10 @@ fn stamp_surreal_surface_landmark(
                                     set_if_in_chunk(chunk, wx, wy, wz, BLOCK_ARCOLOGY_GLASS, false);
                                 }
                             } else if !(u == 4 && (v == 7 || v == 9) && dy <= 3)
-                                && (h > 0.14 || dy < 4) {
-                                    set_if_in_chunk(chunk, wx, wy, wz, BLOCK_FERROCRETE, false);
-                                }
+                                && (h > 0.14 || dy < 4)
+                            {
+                                set_if_in_chunk(chunk, wx, wy, wz, BLOCK_FERROCRETE, false);
+                            }
                         }
                     }
                     if edge_u && hash_2d(world_seed ^ 0xC171_2005, wx, wz) > 0.72 {

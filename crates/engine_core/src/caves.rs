@@ -3557,10 +3557,12 @@ fn generate_region_sub_rivers(
                 }
                 let local_max_drop =
                     max_drop_global.min(((d / 5.5) * 4.0).clamp(16.0, 60.0) as i32);
-                if b.cy <= sy - 3 && b.cy >= sy - local_max_drop
-                    && target_basin.is_none_or(|(_, bd)| d < bd) {
-                        target_basin = Some((*b, d));
-                    }
+                if b.cy <= sy - 3
+                    && b.cy >= sy - local_max_drop
+                    && target_basin.is_none_or(|(_, bd)| d < bd)
+                {
+                    target_basin = Some((*b, d));
+                }
             }
 
             let deep_target_y = match kind {
@@ -3678,7 +3680,9 @@ fn generate_region_sub_rivers(
                         (tx, tz)
                     } else {
                         let target_ang = dz.atan2(dx);
-                        let meander = ((step as f32) * 0.72 + cascade_roll * std::f32::consts::TAU).sin() * 0.30;
+                        let meander = ((step as f32) * 0.72 + cascade_roll * std::f32::consts::TAU)
+                            .sin()
+                            * 0.30;
                         let ang = target_ang + meander * (d / 40.0).clamp(0.15, 1.0);
                         (px + ang.cos() * step_len, pz + ang.sin() * step_len)
                     }
@@ -7924,7 +7928,10 @@ fn stamp_deep_landmarks(
                             chunk.set(lx, ceil_cap as usize, lz, BLOCK_PRECURSOR_ALLOY);
                         }
                         // Shattered control/ticket booth along one platform edge.
-                        if (3..=7).contains(&lon) && (4..=6).contains(&lat) && ceil_cap > floor_y + 4 {
+                        if (3..=7).contains(&lon)
+                            && (4..=6).contains(&lat)
+                            && ceil_cap > floor_y + 4
+                        {
                             let edge = lon == 3 || lon == 7 || lat == 4 || lat == 6;
                             if edge {
                                 for wy in (floor_y + 1)..=(floor_y + 3) {
@@ -8406,21 +8413,20 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::RootboundHollow => {
-            if has_floor
-                && roll > 0.20 {
-                    floor_rep = Some(if roll2 > 0.35 {
-                        BLOCK_RICH_LOAM
-                    } else {
-                        BLOCK_CAVERN_MOSS
-                    });
-                    if roll > 0.88 {
-                        here_rep = Some(BLOCK_RED_TOADSTOOL);
-                    } else if roll > 0.79 {
-                        here_rep = Some(BLOCK_FOREST_FERN);
-                    } else if roll > 0.74 {
-                        here_rep = Some(BLOCK_WILD_SHRUB);
-                    }
+            if has_floor && roll > 0.20 {
+                floor_rep = Some(if roll2 > 0.35 {
+                    BLOCK_RICH_LOAM
+                } else {
+                    BLOCK_CAVERN_MOSS
+                });
+                if roll > 0.88 {
+                    here_rep = Some(BLOCK_RED_TOADSTOOL);
+                } else if roll > 0.79 {
+                    here_rep = Some(BLOCK_FOREST_FERN);
+                } else if roll > 0.74 {
+                    here_rep = Some(BLOCK_WILD_SHRUB);
                 }
+            }
             if has_ceil {
                 if roll > 0.35 {
                     ceil_rep = Some(if roll2 > 0.55 {
@@ -8443,19 +8449,18 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::FloodedLimestoneVault => {
-            if has_floor
-                && roll > 0.16 {
-                    floor_rep = Some(if roll2 > 0.45 {
-                        BLOCK_DRIPSTONE
-                    } else {
-                        BLOCK_RIVER_GRAVEL
-                    });
-                    if roll > 0.88 {
-                        here_rep = Some(BLOCK_STORM_REED);
-                    } else if roll < 0.24 {
-                        here_rep = Some(BLOCK_STALACTITE);
-                    }
+            if has_floor && roll > 0.16 {
+                floor_rep = Some(if roll2 > 0.45 {
+                    BLOCK_DRIPSTONE
+                } else {
+                    BLOCK_RIVER_GRAVEL
+                });
+                if roll > 0.88 {
+                    here_rep = Some(BLOCK_STORM_REED);
+                } else if roll < 0.24 {
+                    here_rep = Some(BLOCK_STALACTITE);
                 }
+            }
             if has_ceil {
                 if roll > 0.24 {
                     ceil_rep = Some(if roll2 > 0.35 {
@@ -8472,16 +8477,15 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::AmberFossilCavern => {
-            if has_floor
-                && roll > 0.14 {
-                    floor_rep = Some(if roll > 0.78 {
-                        BLOCK_AMBER_RESIN
-                    } else if roll2 > 0.40 {
-                        BLOCK_DRIPSTONE
-                    } else {
-                        BLOCK_RICH_LOAM
-                    });
-                }
+            if has_floor && roll > 0.14 {
+                floor_rep = Some(if roll > 0.78 {
+                    BLOCK_AMBER_RESIN
+                } else if roll2 > 0.40 {
+                    BLOCK_DRIPSTONE
+                } else {
+                    BLOCK_RICH_LOAM
+                });
+            }
             if has_ceil {
                 if roll > 0.22 {
                     ceil_rep = Some(if roll > 0.82 {
@@ -8496,21 +8500,20 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::FungalHollow => {
-            if has_floor
-                && roll > 0.14 {
-                    floor_rep = Some(if roll2 > 0.28 {
-                        BLOCK_MYCELIUM_TURF
+            if has_floor && roll > 0.14 {
+                floor_rep = Some(if roll2 > 0.28 {
+                    BLOCK_MYCELIUM_TURF
+                } else {
+                    BLOCK_MUD_PEAT
+                });
+                if roll > 0.80 {
+                    here_rep = Some(if roll2 > 0.36 {
+                        BLOCK_GLOW_MUSHROOM
                     } else {
-                        BLOCK_MUD_PEAT
+                        BLOCK_RED_TOADSTOOL
                     });
-                    if roll > 0.80 {
-                        here_rep = Some(if roll2 > 0.36 {
-                            BLOCK_GLOW_MUSHROOM
-                        } else {
-                            BLOCK_RED_TOADSTOOL
-                        });
-                    }
                 }
+            }
             if has_ceil {
                 if roll > 0.72 {
                     ceil_rep = Some(BLOCK_CAVERN_MOSS);
@@ -8523,21 +8526,20 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::LuminaSporeGarden => {
-            if has_floor
-                && roll > 0.10 {
-                    floor_rep = Some(if roll2 > 0.45 {
-                        BLOCK_MYCELIUM_TURF
+            if has_floor && roll > 0.10 {
+                floor_rep = Some(if roll2 > 0.45 {
+                    BLOCK_MYCELIUM_TURF
+                } else {
+                    BLOCK_CAVERN_MOSS
+                });
+                if roll > 0.74 {
+                    here_rep = Some(if roll2 > 0.30 {
+                        BLOCK_GLOW_MUSHROOM
                     } else {
-                        BLOCK_CAVERN_MOSS
+                        BLOCK_WILDFLOWER_AETHER
                     });
-                    if roll > 0.74 {
-                        here_rep = Some(if roll2 > 0.30 {
-                            BLOCK_GLOW_MUSHROOM
-                        } else {
-                            BLOCK_WILDFLOWER_AETHER
-                        });
-                    }
                 }
+            }
             if has_ceil {
                 if roll > 0.38 {
                     ceil_rep = Some(BLOCK_CAVERN_MOSS);
@@ -8556,45 +8558,43 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::PeatBogCavern => {
-            if has_floor
-                && roll > 0.12 {
-                    floor_rep = Some(if roll2 > 0.90 {
-                        BLOCK_TAR_SHALE
-                    } else if roll2 > 0.30 {
-                        BLOCK_MUD_PEAT
+            if has_floor && roll > 0.12 {
+                floor_rep = Some(if roll2 > 0.90 {
+                    BLOCK_TAR_SHALE
+                } else if roll2 > 0.30 {
+                    BLOCK_MUD_PEAT
+                } else {
+                    BLOCK_RIVER_GRAVEL
+                });
+                if roll > 0.84 {
+                    here_rep = Some(if roll2 > 0.65 {
+                        BLOCK_STORM_REED
+                    } else if roll2 > 0.35 {
+                        BLOCK_FOREST_FERN
                     } else {
-                        BLOCK_RIVER_GRAVEL
+                        BLOCK_RED_TOADSTOOL
                     });
-                    if roll > 0.84 {
-                        here_rep = Some(if roll2 > 0.65 {
-                            BLOCK_STORM_REED
-                        } else if roll2 > 0.35 {
-                            BLOCK_FOREST_FERN
-                        } else {
-                            BLOCK_RED_TOADSTOOL
-                        });
-                    }
                 }
+            }
             if has_ceil && roll > 0.52 {
                 ceil_rep = Some(BLOCK_CAVERN_MOSS);
             }
         }
         CaveBiome::SunkenCoralGrotto => {
-            if has_floor
-                && roll > 0.12 {
-                    floor_rep = Some(if roll2 > 0.45 {
-                        BLOCK_DESERT_SAND
-                    } else if roll2 > 0.18 {
-                        BLOCK_RIVER_GRAVEL
-                    } else {
-                        BLOCK_CAVERN_MOSS
-                    });
-                    if roll > 0.76 {
-                        here_rep = Some(BLOCK_GLOW_LICHEN);
-                    } else if roll < 0.16 && deep_cave {
-                        here_rep = Some(BLOCK_AETHER_CRYSTAL);
-                    }
+            if has_floor && roll > 0.12 {
+                floor_rep = Some(if roll2 > 0.45 {
+                    BLOCK_DESERT_SAND
+                } else if roll2 > 0.18 {
+                    BLOCK_RIVER_GRAVEL
+                } else {
+                    BLOCK_CAVERN_MOSS
+                });
+                if roll > 0.76 {
+                    here_rep = Some(BLOCK_GLOW_LICHEN);
+                } else if roll < 0.16 && deep_cave {
+                    here_rep = Some(BLOCK_AETHER_CRYSTAL);
                 }
+            }
             if has_ceil {
                 if roll > 0.45 {
                     ceil_rep = Some(BLOCK_CAVERN_MOSS);
@@ -8607,23 +8607,22 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::SandstoneCatacomb => {
-            if has_floor
-                && roll > 0.12 {
-                    floor_rep = Some(if roll2 > 0.30 {
-                        BLOCK_SANDSTONE_CARVED
-                    } else if roll2 > 0.06 {
-                        BLOCK_DESERT_SAND
+            if has_floor && roll > 0.12 {
+                floor_rep = Some(if roll2 > 0.30 {
+                    BLOCK_SANDSTONE_CARVED
+                } else if roll2 > 0.06 {
+                    BLOCK_DESERT_SAND
+                } else {
+                    BLOCK_GOLD_ORE
+                });
+                if roll > 0.90 {
+                    here_rep = Some(if roll2 > 0.5 {
+                        BLOCK_STALACTITE
                     } else {
-                        BLOCK_GOLD_ORE
+                        BLOCK_DESERT_SAGE
                     });
-                    if roll > 0.90 {
-                        here_rep = Some(if roll2 > 0.5 {
-                            BLOCK_STALACTITE
-                        } else {
-                            BLOCK_DESERT_SAGE
-                        });
-                    }
                 }
+            }
             if has_ceil {
                 if roll > 0.18 {
                     ceil_rep = Some(BLOCK_SANDSTONE_CARVED);
@@ -8634,19 +8633,18 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::RedMesaCanyon => {
-            if has_floor
-                && roll > 0.12 {
-                    floor_rep = Some(if roll2 > 0.45 {
-                        BLOCK_RED_SAND
-                    } else if roll2 > 0.12 {
-                        BLOCK_SANDSTONE_CARVED
-                    } else {
-                        BLOCK_COPPER_ORE
-                    });
-                    if roll > 0.91 {
-                        here_rep = Some(BLOCK_PRICKLY_PEAR);
-                    }
+            if has_floor && roll > 0.12 {
+                floor_rep = Some(if roll2 > 0.45 {
+                    BLOCK_RED_SAND
+                } else if roll2 > 0.12 {
+                    BLOCK_SANDSTONE_CARVED
+                } else {
+                    BLOCK_COPPER_ORE
+                });
+                if roll > 0.91 {
+                    here_rep = Some(BLOCK_PRICKLY_PEAR);
                 }
+            }
             if has_ceil && roll > 0.20 {
                 ceil_rep = Some(if roll2 > 0.5 {
                     BLOCK_SANDSTONE_CARVED
@@ -8656,13 +8654,12 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::HaliteSaltCavern => {
-            if has_floor
-                && roll > 0.10 {
-                    floor_rep = Some(BLOCK_SALT_CRYSTAL);
-                    if roll > 0.88 {
-                        here_rep = Some(BLOCK_STALACTITE);
-                    }
+            if has_floor && roll > 0.10 {
+                floor_rep = Some(BLOCK_SALT_CRYSTAL);
+                if roll > 0.88 {
+                    here_rep = Some(BLOCK_STALACTITE);
                 }
+            }
             if has_ceil {
                 if roll > 0.14 {
                     ceil_rep = Some(BLOCK_SALT_CRYSTAL);
@@ -8675,26 +8672,25 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::CopperVeinedMine => {
-            if has_floor
-                && roll > 0.22 {
-                    floor_rep = Some(if roll > 0.84 {
-                        BLOCK_COPPER_ORE
-                    } else if roll > 0.78 {
-                        BLOCK_TIN_ORE
-                    } else if roll > 0.72 {
-                        BLOCK_ZINC_ORE
-                    } else if roll > 0.67 {
-                        BLOCK_IRON_ORE
-                    } else if roll > 0.63 {
-                        BLOCK_LEAD_ORE
-                    } else if roll > 0.59 {
-                        BLOCK_ALUMINUM_ORE
-                    } else if roll > 0.56 {
-                        BLOCK_SILVER_ORE
-                    } else {
-                        BLOCK_DRIPSTONE
-                    });
-                }
+            if has_floor && roll > 0.22 {
+                floor_rep = Some(if roll > 0.84 {
+                    BLOCK_COPPER_ORE
+                } else if roll > 0.78 {
+                    BLOCK_TIN_ORE
+                } else if roll > 0.72 {
+                    BLOCK_ZINC_ORE
+                } else if roll > 0.67 {
+                    BLOCK_IRON_ORE
+                } else if roll > 0.63 {
+                    BLOCK_LEAD_ORE
+                } else if roll > 0.59 {
+                    BLOCK_ALUMINUM_ORE
+                } else if roll > 0.56 {
+                    BLOCK_SILVER_ORE
+                } else {
+                    BLOCK_DRIPSTONE
+                });
+            }
             if has_ceil && roll > 0.68 {
                 ceil_rep = Some(if roll2 > 0.65 {
                     BLOCK_COPPER_ORE
@@ -8706,19 +8702,18 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::QuartzChalkGrotto => {
-            if has_floor
-                && roll > 0.15 {
-                    floor_rep = Some(if roll2 > 0.55 {
-                        BLOCK_SALT_CRYSTAL
-                    } else if roll2 > 0.25 {
-                        BLOCK_RIVER_GRAVEL
-                    } else {
-                        BLOCK_DRIPSTONE
-                    });
-                    if roll > 0.90 {
-                        here_rep = Some(BLOCK_STALACTITE);
-                    }
+            if has_floor && roll > 0.15 {
+                floor_rep = Some(if roll2 > 0.55 {
+                    BLOCK_SALT_CRYSTAL
+                } else if roll2 > 0.25 {
+                    BLOCK_RIVER_GRAVEL
+                } else {
+                    BLOCK_DRIPSTONE
+                });
+                if roll > 0.90 {
+                    here_rep = Some(BLOCK_STALACTITE);
                 }
+            }
             if has_ceil {
                 if roll > 0.25 {
                     ceil_rep = Some(BLOCK_SALT_CRYSTAL);
@@ -8758,17 +8753,16 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::PermafrostCrypt => {
-            if has_floor
-                && roll > 0.16 {
-                    floor_rep = Some(if roll2 > 0.35 {
-                        BLOCK_PERMAFROST_TURF
-                    } else {
-                        BLOCK_ICE
-                    });
-                    if roll > 0.91 {
-                        here_rep = Some(BLOCK_FROST_BERRY_BUSH);
-                    }
+            if has_floor && roll > 0.16 {
+                floor_rep = Some(if roll2 > 0.35 {
+                    BLOCK_PERMAFROST_TURF
+                } else {
+                    BLOCK_ICE
+                });
+                if roll > 0.91 {
+                    here_rep = Some(BLOCK_FROST_BERRY_BUSH);
                 }
+            }
             if has_ceil && roll > 0.58 {
                 ceil_rep = Some(BLOCK_ICE);
             }
@@ -8813,26 +8807,24 @@ fn choose_cave_decoration(
                     });
                 }
             }
-            if has_ceil
-                && roll > 0.16 {
-                    ceil_rep = Some(if roll > 0.90 {
-                        BLOCK_MAGMA_CRUST
-                    } else {
-                        BLOCK_VOLCANIC_BASALT
-                    });
-                }
+            if has_ceil && roll > 0.16 {
+                ceil_rep = Some(if roll > 0.90 {
+                    BLOCK_MAGMA_CRUST
+                } else {
+                    BLOCK_VOLCANIC_BASALT
+                });
+            }
         }
         CaveBiome::SulfurFumarole => {
-            if has_floor
-                && roll > 0.10 {
-                    floor_rep = Some(if roll > 0.56 {
-                        BLOCK_SULFUR_CRUST
-                    } else if roll > 0.44 {
-                        BLOCK_MAGMA_CRUST
-                    } else {
-                        BLOCK_VOLCANIC_BASALT
-                    });
-                }
+            if has_floor && roll > 0.10 {
+                floor_rep = Some(if roll > 0.56 {
+                    BLOCK_SULFUR_CRUST
+                } else if roll > 0.44 {
+                    BLOCK_MAGMA_CRUST
+                } else {
+                    BLOCK_VOLCANIC_BASALT
+                });
+            }
             if has_ceil && roll > 0.22 {
                 ceil_rep = Some(if roll > 0.70 {
                     BLOCK_SULFUR_CRUST
@@ -8864,24 +8856,23 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::BasaltColumnHall => {
-            if has_floor
-                && roll > 0.10 {
-                    floor_rep = Some(if roll2 > 0.93 {
-                        BLOCK_COAL_SEAM
-                    } else if roll2 > 0.87 {
-                        BLOCK_IRON_ORE
-                    } else if roll2 > 0.22 {
-                        BLOCK_VOLCANIC_BASALT
-                    } else {
-                        BLOCK_OBSIDIAN_GLASS
-                    });
-                    if roll > 0.87 {
-                        here_rep = Some(BLOCK_STALACTITE);
-                        if roll2 > 0.72 {
-                            rise_block = Some(BLOCK_STALACTITE);
-                        }
+            if has_floor && roll > 0.10 {
+                floor_rep = Some(if roll2 > 0.93 {
+                    BLOCK_COAL_SEAM
+                } else if roll2 > 0.87 {
+                    BLOCK_IRON_ORE
+                } else if roll2 > 0.22 {
+                    BLOCK_VOLCANIC_BASALT
+                } else {
+                    BLOCK_OBSIDIAN_GLASS
+                });
+                if roll > 0.87 {
+                    here_rep = Some(BLOCK_STALACTITE);
+                    if roll2 > 0.72 {
+                        rise_block = Some(BLOCK_STALACTITE);
                     }
                 }
+            }
             if has_ceil {
                 if roll > 0.14 {
                     ceil_rep = Some(BLOCK_VOLCANIC_BASALT);
@@ -8994,25 +8985,24 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::PetrifiedRootVault => {
-            if has_floor
-                && roll > 0.12 {
-                    floor_rep = Some(if roll2 > 0.82 {
-                        BLOCK_AMBER_RESIN
-                    } else if roll2 > 0.45 {
-                        BLOCK_RICH_LOAM
+            if has_floor && roll > 0.12 {
+                floor_rep = Some(if roll2 > 0.82 {
+                    BLOCK_AMBER_RESIN
+                } else if roll2 > 0.45 {
+                    BLOCK_RICH_LOAM
+                } else {
+                    BLOCK_CAVERN_MOSS
+                });
+                if roll > 0.84 {
+                    here_rep = Some(if roll2 > 0.55 {
+                        BLOCK_FOREST_FERN
+                    } else if roll2 > 0.28 {
+                        BLOCK_RED_TOADSTOOL
                     } else {
-                        BLOCK_CAVERN_MOSS
+                        BLOCK_WILD_SHRUB
                     });
-                    if roll > 0.84 {
-                        here_rep = Some(if roll2 > 0.55 {
-                            BLOCK_FOREST_FERN
-                        } else if roll2 > 0.28 {
-                            BLOCK_RED_TOADSTOOL
-                        } else {
-                            BLOCK_WILD_SHRUB
-                        });
-                    }
                 }
+            }
             if has_ceil {
                 if roll > 0.24 {
                     ceil_rep = Some(if roll2 > 0.45 {
@@ -9035,25 +9025,24 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::GildedPyriteSeam => {
-            if has_floor
-                && roll > 0.14 {
-                    floor_rep = Some(if roll > 0.86 {
-                        BLOCK_GOLD_ORE
-                    } else if roll > 0.78 {
-                        BLOCK_SILVER_ORE
-                    } else if roll > 0.70 {
-                        BLOCK_COPPER_ORE
-                    } else if roll > 0.64 {
-                        BLOCK_ZINC_ORE
-                    } else if roll2 > 0.45 {
-                        BLOCK_SANDSTONE_CARVED
-                    } else {
-                        BLOCK_DRIPSTONE
-                    });
-                    if roll > 0.90 {
-                        here_rep = Some(BLOCK_STALACTITE);
-                    }
+            if has_floor && roll > 0.14 {
+                floor_rep = Some(if roll > 0.86 {
+                    BLOCK_GOLD_ORE
+                } else if roll > 0.78 {
+                    BLOCK_SILVER_ORE
+                } else if roll > 0.70 {
+                    BLOCK_COPPER_ORE
+                } else if roll > 0.64 {
+                    BLOCK_ZINC_ORE
+                } else if roll2 > 0.45 {
+                    BLOCK_SANDSTONE_CARVED
+                } else {
+                    BLOCK_DRIPSTONE
+                });
+                if roll > 0.90 {
+                    here_rep = Some(BLOCK_STALACTITE);
                 }
+            }
             if has_ceil {
                 if roll > 0.24 {
                     ceil_rep = Some(if roll2 > 0.84 {
@@ -9072,21 +9061,20 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::GeothermalTerrace => {
-            if has_floor
-                && roll > 0.10 {
-                    floor_rep = Some(if roll2 > 0.72 {
-                        BLOCK_SALT_CRYSTAL
-                    } else if roll2 > 0.50 {
-                        BLOCK_DRIPSTONE
-                    } else if roll2 > 0.32 {
-                        BLOCK_SULFUR_CRUST
-                    } else {
-                        BLOCK_CAVERN_MOSS
-                    });
-                    if roll > 0.82 {
-                        here_rep = Some(BLOCK_GLOW_LICHEN);
-                    }
+            if has_floor && roll > 0.10 {
+                floor_rep = Some(if roll2 > 0.72 {
+                    BLOCK_SALT_CRYSTAL
+                } else if roll2 > 0.50 {
+                    BLOCK_DRIPSTONE
+                } else if roll2 > 0.32 {
+                    BLOCK_SULFUR_CRUST
+                } else {
+                    BLOCK_CAVERN_MOSS
+                });
+                if roll > 0.82 {
+                    here_rep = Some(BLOCK_GLOW_LICHEN);
                 }
+            }
             if has_ceil && roll > 0.24 {
                 ceil_rep = Some(if roll2 > 0.58 {
                     BLOCK_SALT_CRYSTAL
@@ -9142,21 +9130,20 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::BitumenTarHollow => {
-            if has_floor
-                && roll > 0.08 {
-                    floor_rep = Some(if roll2 > 0.92 {
-                        BLOCK_AMBER_RESIN
-                    } else if roll2 > 0.78 {
-                        BLOCK_COAL_SEAM
-                    } else if roll2 > 0.36 {
-                        BLOCK_TAR_SHALE
-                    } else {
-                        BLOCK_VOLCANIC_BASALT
-                    });
-                    if roll > 0.90 {
-                        here_rep = Some(BLOCK_STALACTITE);
-                    }
+            if has_floor && roll > 0.08 {
+                floor_rep = Some(if roll2 > 0.92 {
+                    BLOCK_AMBER_RESIN
+                } else if roll2 > 0.78 {
+                    BLOCK_COAL_SEAM
+                } else if roll2 > 0.36 {
+                    BLOCK_TAR_SHALE
+                } else {
+                    BLOCK_VOLCANIC_BASALT
+                });
+                if roll > 0.90 {
+                    here_rep = Some(BLOCK_STALACTITE);
                 }
+            }
             if has_ceil && roll > 0.16 {
                 ceil_rep = Some(if roll2 > 0.45 {
                     BLOCK_TAR_SHALE
@@ -9166,25 +9153,24 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::BioluminescentCanopy => {
-            if has_floor
-                && roll > 0.08 {
-                    floor_rep = Some(if roll2 > 0.45 {
-                        BLOCK_CAVERN_MOSS
+            if has_floor && roll > 0.08 {
+                floor_rep = Some(if roll2 > 0.45 {
+                    BLOCK_CAVERN_MOSS
+                } else {
+                    BLOCK_MYCELIUM_TURF
+                });
+                if roll > 0.72 {
+                    here_rep = Some(if roll2 > 0.72 {
+                        BLOCK_BAMBOO
+                    } else if roll2 > 0.46 {
+                        BLOCK_GLOW_MUSHROOM
+                    } else if roll2 > 0.24 {
+                        BLOCK_GLOW_LICHEN
                     } else {
-                        BLOCK_MYCELIUM_TURF
+                        BLOCK_WILDFLOWER_AETHER
                     });
-                    if roll > 0.72 {
-                        here_rep = Some(if roll2 > 0.72 {
-                            BLOCK_BAMBOO
-                        } else if roll2 > 0.46 {
-                            BLOCK_GLOW_MUSHROOM
-                        } else if roll2 > 0.24 {
-                            BLOCK_GLOW_LICHEN
-                        } else {
-                            BLOCK_WILDFLOWER_AETHER
-                        });
-                    }
                 }
+            }
             if has_ceil {
                 if roll > 0.22 {
                     ceil_rep = Some(BLOCK_CAVERN_MOSS);
@@ -9208,23 +9194,22 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::AetherRootUndercroft => {
-            if has_floor
-                && roll > 0.10 {
-                    floor_rep = Some(if roll2 > 0.62 {
-                        BLOCK_CAVERN_MOSS
-                    } else if roll2 > 0.32 {
-                        BLOCK_LAVENDER_TURF
+            if has_floor && roll > 0.10 {
+                floor_rep = Some(if roll2 > 0.62 {
+                    BLOCK_CAVERN_MOSS
+                } else if roll2 > 0.32 {
+                    BLOCK_LAVENDER_TURF
+                } else {
+                    BLOCK_RICH_LOAM
+                });
+                if roll > 0.80 {
+                    here_rep = Some(if roll2 > 0.50 {
+                        BLOCK_WILDFLOWER_AETHER
                     } else {
-                        BLOCK_RICH_LOAM
+                        BLOCK_GLOW_MUSHROOM
                     });
-                    if roll > 0.80 {
-                        here_rep = Some(if roll2 > 0.50 {
-                            BLOCK_WILDFLOWER_AETHER
-                        } else {
-                            BLOCK_GLOW_MUSHROOM
-                        });
-                    }
                 }
+            }
             if has_ceil {
                 if roll > 0.18 {
                     ceil_rep = Some(if roll2 > 0.42 {
@@ -9252,17 +9237,16 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::PrismSaltMirrorVault => {
-            if has_floor
-                && roll > 0.08 {
-                    floor_rep = Some(if roll2 > 0.36 {
-                        BLOCK_SALT_CRYSTAL
-                    } else {
-                        BLOCK_AETHER_GLASS
-                    });
-                    if roll > 0.84 {
-                        here_rep = Some(BLOCK_AETHER_CRYSTAL);
-                    }
+            if has_floor && roll > 0.08 {
+                floor_rep = Some(if roll2 > 0.36 {
+                    BLOCK_SALT_CRYSTAL
+                } else {
+                    BLOCK_AETHER_GLASS
+                });
+                if roll > 0.84 {
+                    here_rep = Some(BLOCK_AETHER_CRYSTAL);
                 }
+            }
             if has_ceil {
                 if roll > 0.12 {
                     ceil_rep = Some(BLOCK_SALT_CRYSTAL);
@@ -9275,26 +9259,25 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::FulguriteGlassRift => {
-            if has_floor
-                && roll > 0.08 {
-                    floor_rep = Some(if roll2 > 0.58 {
-                        BLOCK_OBSIDIAN_GLASS
-                    } else if roll2 > 0.30 {
-                        BLOCK_AMBER_RESIN
+            if has_floor && roll > 0.08 {
+                floor_rep = Some(if roll2 > 0.58 {
+                    BLOCK_OBSIDIAN_GLASS
+                } else if roll2 > 0.30 {
+                    BLOCK_AMBER_RESIN
+                } else {
+                    BLOCK_VOLCANIC_BASALT
+                });
+                if roll > 0.82 {
+                    here_rep = Some(if roll2 > 0.52 {
+                        BLOCK_AETHER_GLASS
                     } else {
-                        BLOCK_VOLCANIC_BASALT
+                        BLOCK_STALACTITE
                     });
-                    if roll > 0.82 {
-                        here_rep = Some(if roll2 > 0.52 {
-                            BLOCK_AETHER_GLASS
-                        } else {
-                            BLOCK_STALACTITE
-                        });
-                        if here_rep == Some(BLOCK_STALACTITE) && roll2 > 0.72 {
-                            rise_block = Some(BLOCK_STALACTITE);
-                        }
+                    if here_rep == Some(BLOCK_STALACTITE) && roll2 > 0.72 {
+                        rise_block = Some(BLOCK_STALACTITE);
                     }
                 }
+            }
             if has_ceil {
                 if roll > 0.14 {
                     ceil_rep = Some(if roll2 > 0.38 {
@@ -9311,25 +9294,24 @@ fn choose_cave_decoration(
             }
         }
         CaveBiome::BrassVeinFoundryCavern => {
-            if has_floor
-                && roll > 0.10 {
-                    floor_rep = Some(if roll > 0.86 {
-                        BLOCK_COPPER_ORE
-                    } else if roll > 0.78 {
-                        BLOCK_ZINC_ORE
-                    } else if roll > 0.70 {
-                        BLOCK_TIN_ORE
-                    } else if roll > 0.62 {
-                        BLOCK_AMBER_RESIN
-                    } else if roll2 > 0.42 {
-                        BLOCK_VOLCANIC_BASALT
-                    } else {
-                        BLOCK_DRIPSTONE
-                    });
-                    if roll > 0.90 {
-                        here_rep = Some(BLOCK_STALACTITE);
-                    }
+            if has_floor && roll > 0.10 {
+                floor_rep = Some(if roll > 0.86 {
+                    BLOCK_COPPER_ORE
+                } else if roll > 0.78 {
+                    BLOCK_ZINC_ORE
+                } else if roll > 0.70 {
+                    BLOCK_TIN_ORE
+                } else if roll > 0.62 {
+                    BLOCK_AMBER_RESIN
+                } else if roll2 > 0.42 {
+                    BLOCK_VOLCANIC_BASALT
+                } else {
+                    BLOCK_DRIPSTONE
+                });
+                if roll > 0.90 {
+                    here_rep = Some(BLOCK_STALACTITE);
                 }
+            }
             if has_ceil {
                 if roll > 0.18 {
                     ceil_rep = Some(if roll2 > 0.78 {

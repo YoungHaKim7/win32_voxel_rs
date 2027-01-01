@@ -399,7 +399,11 @@ pub fn max_craftable_batches(inv: &PlayerInventory, recipe: &RecipeDefPack) -> u
     recipe
         .inputs
         .iter()
-        .map(|ing| inv.count_item(&ing.item_id).checked_div(ing.count).unwrap_or(999))
+        .map(|ing| {
+            inv.count_item(&ing.item_id)
+                .checked_div(ing.count)
+                .unwrap_or(999)
+        })
         .min()
         .unwrap_or(0)
 }

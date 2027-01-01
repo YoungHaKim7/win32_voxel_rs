@@ -128,20 +128,48 @@ impl VelorenRenderer {
     /// (or generates fallback value noise), allocates the 2048×2048 shadow map, and initializes
     /// the shared repeating quad index buffer.
     pub fn new(ctx: &D3D11Context, noise_png_path: Option<&Path>) -> Result<Self, String> {
-        let shadow_vs_bc =
-            ctx.compile_hlsl(VELOREN_SHADERS_HLSL, "veloren.hlsl", "veloren_shadow_vert", "vs_5_0")?;
-        let terrain_vs_bc =
-            ctx.compile_hlsl(VELOREN_SHADERS_HLSL, "veloren.hlsl", "veloren_terrain_vert", "vs_5_0")?;
-        let terrain_ps_bc =
-            ctx.compile_hlsl(VELOREN_SHADERS_HLSL, "veloren.hlsl", "veloren_terrain_frag", "ps_5_0")?;
-        let sky_vs_bc =
-            ctx.compile_hlsl(VELOREN_SHADERS_HLSL, "veloren.hlsl", "veloren_sky_vert", "vs_5_0")?;
-        let sky_ps_bc =
-            ctx.compile_hlsl(VELOREN_SHADERS_HLSL, "veloren.hlsl", "veloren_sky_frag", "ps_5_0")?;
-        let fluid_vs_bc =
-            ctx.compile_hlsl(VELOREN_SHADERS_HLSL, "veloren.hlsl", "veloren_fluid_vert", "vs_5_0")?;
-        let fluid_ps_bc =
-            ctx.compile_hlsl(VELOREN_SHADERS_HLSL, "veloren.hlsl", "veloren_fluid_frag", "ps_5_0")?;
+        let shadow_vs_bc = ctx.compile_hlsl(
+            VELOREN_SHADERS_HLSL,
+            "veloren.hlsl",
+            "veloren_shadow_vert",
+            "vs_5_0",
+        )?;
+        let terrain_vs_bc = ctx.compile_hlsl(
+            VELOREN_SHADERS_HLSL,
+            "veloren.hlsl",
+            "veloren_terrain_vert",
+            "vs_5_0",
+        )?;
+        let terrain_ps_bc = ctx.compile_hlsl(
+            VELOREN_SHADERS_HLSL,
+            "veloren.hlsl",
+            "veloren_terrain_frag",
+            "ps_5_0",
+        )?;
+        let sky_vs_bc = ctx.compile_hlsl(
+            VELOREN_SHADERS_HLSL,
+            "veloren.hlsl",
+            "veloren_sky_vert",
+            "vs_5_0",
+        )?;
+        let sky_ps_bc = ctx.compile_hlsl(
+            VELOREN_SHADERS_HLSL,
+            "veloren.hlsl",
+            "veloren_sky_frag",
+            "ps_5_0",
+        )?;
+        let fluid_vs_bc = ctx.compile_hlsl(
+            VELOREN_SHADERS_HLSL,
+            "veloren.hlsl",
+            "veloren_fluid_vert",
+            "vs_5_0",
+        )?;
+        let fluid_ps_bc = ctx.compile_hlsl(
+            VELOREN_SHADERS_HLSL,
+            "veloren.hlsl",
+            "veloren_fluid_frag",
+            "ps_5_0",
+        )?;
 
         let shadow_vs = ctx.create_vertex_shader(&shadow_vs_bc)?;
         let terrain_vs = ctx.create_vertex_shader(&terrain_vs_bc)?;
@@ -154,18 +182,15 @@ impl VelorenRenderer {
         let u32_pair_layout = build_u32_pair_input_layout(ctx, &terrain_vs_bc)?;
 
         let noise_tex = load_or_generate_noise_texture(ctx, noise_png_path)?;
-        let noise_sampler = ctx.create_sampler_state(
-            D3D11_FILTER_MIN_MAG_MIP_LINEAR,
-            D3D11_TEXTURE_ADDRESS_WRAP,
-        )?;
+        let noise_sampler =
+            ctx.create_sampler_state(D3D11_FILTER_MIN_MAG_MIP_LINEAR, D3D11_TEXTURE_ADDRESS_WRAP)?;
         let shadow_map = ctx.create_depth_target(VELOREN_SHADOW_RES, VELOREN_SHADOW_RES, true)?;
-        let shadow_sampler = ctx.create_sampler_state(
-            D3D11_FILTER_MIN_MAG_MIP_POINT,
-            D3D11_TEXTURE_ADDRESS_CLAMP,
-        )?;
+        let shadow_sampler =
+            ctx.create_sampler_state(D3D11_FILTER_MIN_MAG_MIP_POINT, D3D11_TEXTURE_ADDRESS_CLAMP)?;
         let scene_depth = ctx.create_depth_target(1280, 720, false)?;
 
-        let shadow_depth_state = ctx.create_depth_stencil_state(D3D11_COMPARISON_LESS_EQUAL, true)?;
+        let shadow_depth_state =
+            ctx.create_depth_stencil_state(D3D11_COMPARISON_LESS_EQUAL, true)?;
         let terrain_depth_state =
             ctx.create_depth_stencil_state(D3D11_COMPARISON_GREATER_EQUAL, true)?;
         let sky_depth_state =
@@ -297,7 +322,12 @@ impl VelorenRenderer {
         self.chunks.len()
     }
 
-    fn ensure_depth_size(&mut self, ctx: &D3D11Context, width: u32, height: u32) -> Result<(), String> {
+    fn ensure_depth_size(
+        &mut self,
+        ctx: &D3D11Context,
+        width: u32,
+        height: u32,
+    ) -> Result<(), String> {
         let w = width.max(1);
         let h = height.max(1);
         if self.scene_depth.width != w || self.scene_depth.height != h {

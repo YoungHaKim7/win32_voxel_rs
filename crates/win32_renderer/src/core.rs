@@ -10,19 +10,18 @@ use std::{
     hint::{cold_path, likely},
     mem::size_of,
     path::Path,
-    ptr,
-    slice,
+    ptr, slice,
 };
 
 use windows::Win32::{
     Foundation::{HMODULE, HWND},
     Graphics::{
+        Direct3D::Fxc::{D3DCOMPILE_ENABLE_STRICTNESS, D3DCOMPILE_OPTIMIZATION_LEVEL3, D3DCompile},
         Direct3D::{
             D3D_DRIVER_TYPE_HARDWARE, D3D_DRIVER_TYPE_WARP, D3D_FEATURE_LEVEL,
             D3D_FEATURE_LEVEL_11_0, D3D_FEATURE_LEVEL_11_1, D3D_SRV_DIMENSION_TEXTURE2D,
             D3D_SRV_DIMENSION_TEXTURE2DARRAY, ID3DBlob,
         },
-        Direct3D::Fxc::{D3DCOMPILE_ENABLE_STRICTNESS, D3DCOMPILE_OPTIMIZATION_LEVEL3, D3DCompile},
         Direct3D11::{
             D3D11_BIND_CONSTANT_BUFFER, D3D11_BIND_DEPTH_STENCIL, D3D11_BIND_INDEX_BUFFER,
             D3D11_BIND_RENDER_TARGET, D3D11_BIND_SHADER_RESOURCE, D3D11_BIND_VERTEX_BUFFER,
@@ -127,7 +126,9 @@ impl D3D11Context {
                 Ok((d, c, fl)) => (d, c, fl, false),
                 Err(hw_err) => {
                     cold_path();
-                    tracing::warn!("D3D11 hardware device unavailable ({hw_err}); falling back to WARP");
+                    tracing::warn!(
+                        "D3D11 hardware device unavailable ({hw_err}); falling back to WARP"
+                    );
                     let (d, c, fl) = try_create_device(D3D_DRIVER_TYPE_WARP, flags, &levels)?;
                     (d, c, fl, true)
                 }
@@ -199,7 +200,8 @@ impl D3D11Context {
                 .map_err(|e| format!("CreateSwapChainForHwnd failed: {e}"))?;
             let _ = factory.MakeWindowAssociation(hwnd, DXGI_MWA_NO_ALT_ENTER);
 
-            let backbuffer = self.wrap_swapchain_backbuffer(&swapchain, width.max(1), height.max(1))?;
+            let backbuffer =
+                self.wrap_swapchain_backbuffer(&swapchain, width.max(1), height.max(1))?;
             Ok(SwapchainSurface {
                 swapchain,
                 backbuffer,
@@ -223,7 +225,13 @@ impl D3D11Context {
             surface.backbuffer = dummy;
             surface
                 .swapchain
-                .ResizeBuffers(2, w, h, COLOR_FORMAT, windows::Win32::Graphics::Dxgi::DXGI_SWAP_CHAIN_FLAG(0))
+                .ResizeBuffers(
+                    2,
+                    w,
+                    h,
+                    COLOR_FORMAT,
+                    windows::Win32::Graphics::Dxgi::DXGI_SWAP_CHAIN_FLAG(0),
+                )
                 .map_err(|e| format!("IDXGISwapChain1::ResizeBuffers({w}x{h}) failed: {e}"))?;
             surface.backbuffer = self.wrap_swapchain_backbuffer(&surface.swapchain, w, h)?;
         }
@@ -365,7 +373,11 @@ impl D3D11Context {
     }
 
     /// Uploads a vertex slice and `u32` index slice into an indexed [`GpuMesh`].
-    pub fn upload_indexed_mesh_u32<V: Copy>(&self, verts: &[V], indices: &[u32]) -> Option<GpuMesh> {
+    pub fn upload_indexed_mesh_u32<V: Copy>(
+        &self,
+        verts: &[V],
+        indices: &[u32],
+    ) -> Option<GpuMesh> {
         if verts.is_empty() || indices.is_empty() {
             return None;
         }
@@ -687,7 +699,9 @@ impl D3D11Context {
             let mut tex = None;
             self.device
                 .CreateTexture2D(&desc, None, Some(&mut tex))
-                .map_err(|e| format!("CreateTexture2D(2DArray {width}x{height}x{layers}) failed: {e}"))?;
+                .map_err(|e| {
+                    format!("CreateTexture2D(2DArray {width}x{height}x{layers}) failed: {e}")
+                })?;
             let texture = tex.ok_or_else(|| "2D array texture was null".to_string())?;
 
             let row_pitch = width * 4;

@@ -1036,8 +1036,9 @@ pub fn generate_base_tile(layer: u32) -> RgbaImage {
                     let inner_rim = x == 1 || y == 1 || x == w - 2 || y == h - 2;
                     let facet_ridge = ((x + y) % 6 == 0)
                         || ((x as i32 - y as i32).abs() == 4 && (2..=13).contains(&y));
-                    let core =
-                        (5..=10).contains(&x) && (4..=11).contains(&y) && (coarse > 0.38 || n > 0.48);
+                    let core = (5..=10).contains(&x)
+                        && (4..=11).contains(&y)
+                        && (coarse > 0.38 || n > 0.48);
                     let inclusion = (x == 3 && y == 11)
                         || (x == 4 && y == 10)
                         || (x == 11 && y == 5)
@@ -1700,7 +1701,8 @@ pub fn generate_base_tile(layer: u32) -> RgbaImage {
                     let streak =
                         ((x * 5 + 3) % 7 == 0) && (y < 6 || (8..13).contains(&y)) && n > 0.35;
                     let rust = ((x * 11 + y * 7) % 29 == 0) && coarse > 0.52;
-                    let crack = ((4..=7).contains(&x) && y == 11) || (x == 7 && (11..=13).contains(&y));
+                    let crack =
+                        ((4..=7).contains(&x) && y == 11) || (x == 7 && (11..=13).contains(&y));
                     let moss = y >= 14 && (x % 3 == 0) && coarse > 0.48;
                     let c = if rust {
                         lerp3([0.46, 0.30, 0.22], [0.58, 0.38, 0.26], n)
@@ -1755,7 +1757,8 @@ pub fn generate_base_tile(layer: u32) -> RgbaImage {
                 // 127: Surge-Fused Conduit (armored housing with brass clamps & luminous cyan-teal / amber busbars)
                 127 => {
                     let border = x <= 1 || x >= 14 || y <= 1 || y >= 14;
-                    let clamp_band = (x == 4 || x == 5 || x == 10 || x == 11) && (2..=13).contains(&y);
+                    let clamp_band =
+                        (x == 4 || x == 5 || x == 10 || x == 11) && (2..=13).contains(&y);
                     let bus_cyan = (y == 6 || y == 7 || y == 9) && !clamp_band && !border;
                     let bus_amber = y == 8 && !clamp_band && !border;
                     let core_hi = (6..=9).contains(&x) && (y == 7 || y == 8);

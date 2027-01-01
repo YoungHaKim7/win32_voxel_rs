@@ -12,31 +12,29 @@ use std::{
     sync::atomic::{AtomicU64, Ordering},
 };
 
-use windows::{
-    Win32::{
-        Foundation::{HWND, POINT, RECT},
-        Graphics::{
-            Dwm::{DWMWA_USE_IMMERSIVE_DARK_MODE, DwmSetWindowAttribute},
-            Gdi::ClientToScreen,
+use windows::Win32::{
+    Foundation::{HWND, POINT, RECT},
+    Graphics::{
+        Dwm::{DWMWA_USE_IMMERSIVE_DARK_MODE, DwmSetWindowAttribute},
+        Gdi::ClientToScreen,
+    },
+    Media::{timeBeginPeriod, timeEndPeriod},
+    System::{
+        LibraryLoader::{GetModuleHandleW, GetProcAddress, LoadLibraryW},
+        Performance::{QueryPerformanceCounter, QueryPerformanceFrequency},
+        SystemInformation::{GetSystemInfo, SYSTEM_INFO},
+    },
+    UI::{
+        HiDpi::{
+            DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2, GetDpiForSystem, GetDpiForWindow,
+            SetProcessDpiAwarenessContext,
         },
-        Media::{timeBeginPeriod, timeEndPeriod},
-        System::{
-            LibraryLoader::{GetModuleHandleW, GetProcAddress, LoadLibraryW},
-            Performance::{QueryPerformanceCounter, QueryPerformanceFrequency},
-            SystemInformation::{GetSystemInfo, SYSTEM_INFO},
+        Input::KeyboardAndMouse::{GetAsyncKeyState, VK_CONTROL, VK_MENU, VK_SHIFT},
+        Input::{
+            GetRawInputData, HRAWINPUT, MOUSE_MOVE_ABSOLUTE, RAWINPUT, RAWINPUTDEVICE,
+            RAWINPUTHEADER, RID_INPUT, RIDEV_INPUTSINK, RIM_TYPEMOUSE, RegisterRawInputDevices,
         },
-        UI::{
-            HiDpi::{
-                DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2, GetDpiForSystem, GetDpiForWindow,
-                SetProcessDpiAwarenessContext,
-            },
-            Input::{
-                GetRawInputData, HRAWINPUT, MOUSE_MOVE_ABSOLUTE, RAWINPUT, RAWINPUTDEVICE,
-                RAWINPUTHEADER, RID_INPUT, RIDEV_INPUTSINK, RIM_TYPEMOUSE, RegisterRawInputDevices,
-            },
-            Input::KeyboardAndMouse::{GetAsyncKeyState, VK_CONTROL, VK_MENU, VK_SHIFT},
-            WindowsAndMessaging::{ClipCursor, GetClientRect, ShowCursor},
-        },
+        WindowsAndMessaging::{ClipCursor, GetClientRect, ShowCursor},
     },
 };
 use windows_core::{BOOL, PCSTR, PCWSTR};
@@ -356,8 +354,7 @@ pub unsafe fn current_modifier_states() -> (bool, bool, bool) {
 /// # Safety
 /// Calls the Win32 `GetModuleHandleW` FFI entry point.
 pub unsafe fn current_module_handle() -> Result<windows::Win32::Foundation::HMODULE, String> {
-    GetModuleHandleW(PCWSTR::null())
-        .map_err(|e| format!("GetModuleHandleW(NULL) failed: {e}"))
+    GetModuleHandleW(PCWSTR::null()).map_err(|e| format!("GetModuleHandleW(NULL) failed: {e}"))
 }
 
 /// Demonstrates calling a dynamically resolved `extern "system"` function pointer via `GetProcAddress`

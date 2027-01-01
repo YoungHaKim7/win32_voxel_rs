@@ -936,9 +936,7 @@ pub fn run(cli: &Cli, harness: &HarnessConfig) -> Result<(), String> {
             state.cleanup();
         }
 
-        if !fly_mode
-            && let Some(pos) = state.read_component_copied::<Pos>(player_entity)
-        {
+        if !fly_mode && let Some(pos) = state.read_component_copied::<Pos>(player_entity) {
             cam_pos = pos.0 + Vec3::new(0.0, 0.0, 1.65);
         }
 

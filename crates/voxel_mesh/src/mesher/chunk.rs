@@ -775,7 +775,9 @@ impl LightWindow {
                                 };
                                 let dy = if ly < y_lo {
                                     y_lo - ly
-                                } else { ly.saturating_sub(y_hi) };
+                                } else {
+                                    ly.saturating_sub(y_hi)
+                                };
                                 if dx + dz + dy >= em as usize {
                                     continue;
                                 }

@@ -125,16 +125,36 @@ impl AetherRenderer {
     /// Compiles Aetherwork HLSL SM5.0 shaders, builds all pipeline states, uploads the
     /// hardware-mipmapped 129-layer 2D-array block atlas, and allocates the 2048×2048 shadow map.
     pub fn new(ctx: &D3D11Context, atlas: &BlockTextureAtlas) -> Result<Self, String> {
-        let shadow_vs_bc =
-            ctx.compile_hlsl(AETHER_SHADERS_HLSL, "aether.hlsl", "aether_shadow_vert", "vs_5_0")?;
-        let voxel_vs_bc =
-            ctx.compile_hlsl(AETHER_SHADERS_HLSL, "aether.hlsl", "aether_voxel_vert", "vs_5_0")?;
-        let voxel_ps_bc =
-            ctx.compile_hlsl(AETHER_SHADERS_HLSL, "aether.hlsl", "aether_voxel_frag", "ps_5_0")?;
-        let sky_vs_bc =
-            ctx.compile_hlsl(AETHER_SHADERS_HLSL, "aether.hlsl", "aether_sky_vert", "vs_5_0")?;
-        let sky_ps_bc =
-            ctx.compile_hlsl(AETHER_SHADERS_HLSL, "aether.hlsl", "aether_sky_frag", "ps_5_0")?;
+        let shadow_vs_bc = ctx.compile_hlsl(
+            AETHER_SHADERS_HLSL,
+            "aether.hlsl",
+            "aether_shadow_vert",
+            "vs_5_0",
+        )?;
+        let voxel_vs_bc = ctx.compile_hlsl(
+            AETHER_SHADERS_HLSL,
+            "aether.hlsl",
+            "aether_voxel_vert",
+            "vs_5_0",
+        )?;
+        let voxel_ps_bc = ctx.compile_hlsl(
+            AETHER_SHADERS_HLSL,
+            "aether.hlsl",
+            "aether_voxel_frag",
+            "ps_5_0",
+        )?;
+        let sky_vs_bc = ctx.compile_hlsl(
+            AETHER_SHADERS_HLSL,
+            "aether.hlsl",
+            "aether_sky_vert",
+            "vs_5_0",
+        )?;
+        let sky_ps_bc = ctx.compile_hlsl(
+            AETHER_SHADERS_HLSL,
+            "aether.hlsl",
+            "aether_sky_frag",
+            "ps_5_0",
+        )?;
 
         let shadow_vs = ctx.create_vertex_shader(&shadow_vs_bc)?;
         let voxel_vs = ctx.create_vertex_shader(&voxel_vs_bc)?;
@@ -157,13 +177,12 @@ impl AetherRenderer {
         )?;
         let shadow_map =
             ctx.create_depth_target(SHADOW_MAP_RESOLUTION, SHADOW_MAP_RESOLUTION, true)?;
-        let shadow_sampler = ctx.create_sampler_state(
-            D3D11_FILTER_MIN_MAG_MIP_POINT,
-            D3D11_TEXTURE_ADDRESS_CLAMP,
-        )?;
+        let shadow_sampler =
+            ctx.create_sampler_state(D3D11_FILTER_MIN_MAG_MIP_POINT, D3D11_TEXTURE_ADDRESS_CLAMP)?;
         let scene_depth = ctx.create_depth_target(1280, 720, false)?;
 
-        let shadow_depth_state = ctx.create_depth_stencil_state(D3D11_COMPARISON_LESS_EQUAL, true)?;
+        let shadow_depth_state =
+            ctx.create_depth_stencil_state(D3D11_COMPARISON_LESS_EQUAL, true)?;
         let opaque_depth_state = ctx.create_depth_stencil_state(D3D11_COMPARISON_GREATER, true)?;
         let sky_depth_state =
             ctx.create_depth_stencil_state(D3D11_COMPARISON_GREATER_EQUAL, false)?;

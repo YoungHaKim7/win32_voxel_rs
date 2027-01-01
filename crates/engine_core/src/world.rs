@@ -5861,10 +5861,14 @@ fn stamp_chunk_trees(
             }
             let lx = wx - base_wx;
             let lz = wz - base_wz;
-            if lx >= 0 && lx < (CHUNK_SIZE_X as i32) && lz >= 0 && lz < (CHUNK_SIZE_Z as i32)
-                && (!only_air || ch.get(lx as usize, wy as usize, lz as usize) == BLOCK_AIR) {
-                    ch.set(lx as usize, wy as usize, lz as usize, id);
-                }
+            if lx >= 0
+                && lx < (CHUNK_SIZE_X as i32)
+                && lz >= 0
+                && lz < (CHUNK_SIZE_Z as i32)
+                && (!only_air || ch.get(lx as usize, wy as usize, lz as usize) == BLOCK_AIR)
+            {
+                ch.set(lx as usize, wy as usize, lz as usize, id);
+            }
         };
 
     let has_solid_ground_at = |ch: &VoxelChunk, wx: i32, wy: i32, wz: i32| -> bool {

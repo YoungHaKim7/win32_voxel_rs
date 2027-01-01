@@ -1776,9 +1776,10 @@ impl SimulationEngine {
         }
         if (block_id == BLOCK_AIR
             || (!is_chest_block(block_id) && !Self::is_directional_station_block(block_id)))
-            && self.block_facings.remove(&pos).is_some() {
-                self.block_facings_epoch = self.block_facings_epoch.wrapping_add(1);
-            }
+            && self.block_facings.remove(&pos).is_some()
+        {
+            self.block_facings_epoch = self.block_facings_epoch.wrapping_add(1);
+        }
         let touched_machine = |id: u16| {
             is_kinetic_block(id)
                 || is_fluid_network_block(id)
@@ -2742,27 +2743,26 @@ impl SimulationEngine {
                     self.food_ovens.push(oven);
                 }
             }
-            BLOCK_ENCASED_FAN
-                if !self.kinetic_machines.iter().any(|m| m.pos == pos) => {
-                    let machine = KineticMachine::new(
-                        uid,
-                        pos,
-                        KineticAxis::Z,
-                        KineticMachineKind::EncasedFan {
-                            wash_mode: true,
-                            facing_sign: 1,
-                        },
-                    );
-                    let ku_impact = machine.ku_impact;
-                    self.kinetic_machines.push(machine);
-                    self.kinetic_graph.insert_node(
-                        pos,
-                        KineticComponentKind::Consumer {
-                            axis: KineticAxis::Z,
-                            ku_impact,
-                        },
-                    );
-                }
+            BLOCK_ENCASED_FAN if !self.kinetic_machines.iter().any(|m| m.pos == pos) => {
+                let machine = KineticMachine::new(
+                    uid,
+                    pos,
+                    KineticAxis::Z,
+                    KineticMachineKind::EncasedFan {
+                        wash_mode: true,
+                        facing_sign: 1,
+                    },
+                );
+                let ku_impact = machine.ku_impact;
+                self.kinetic_machines.push(machine);
+                self.kinetic_graph.insert_node(
+                    pos,
+                    KineticComponentKind::Consumer {
+                        axis: KineticAxis::Z,
+                        ku_impact,
+                    },
+                );
+            }
             _ => {}
         }
     }
@@ -9043,10 +9043,11 @@ impl SimulationEngine {
                             }
                         }
                         b if is_tree_leaf_block(b)
-                            && self.drop_roll_unit(x, y, z, 0x5A91) < 0.28 => {
-                                let sap = Self::sapling_item_for_tree(false, b);
-                                self.spawn_dropped_item(sap, 1, drop_pos);
-                            }
+                            && self.drop_roll_unit(x, y, z, 0x5A91) < 0.28 =>
+                        {
+                            let sap = Self::sapling_item_for_tree(false, b);
+                            self.spawn_dropped_item(sap, 1, drop_pos);
+                        }
                         _ => {}
                     }
                 }
@@ -10641,10 +10642,12 @@ impl SimulationEngine {
                     continue;
                 }
                 let d_player = (wk.pos[0] - player_feet[0]).hypot(wk.pos[2] - player_feet[2]);
-                if d_player <= combat_range && (wk.pos[1] - player_feet[1]).abs() <= 14.0
-                    && threat.map(|(_, best)| d_player < best).unwrap_or(true) {
-                        threat = Some((w_idx, d_player));
-                    }
+                if d_player <= combat_range
+                    && (wk.pos[1] - player_feet[1]).abs() <= 14.0
+                    && threat.map(|(_, best)| d_player < best).unwrap_or(true)
+                {
+                    threat = Some((w_idx, d_player));
+                }
             }
 
             if let Some((w_idx, _)) = threat {
@@ -15240,7 +15243,8 @@ impl SimulationEngine {
 
         for kind in WorldFluidKind::ALL {
             let def = kind.def();
-            if current_tick.is_multiple_of(def.tick_interval) && !self.fluid_queues[kind.index()].is_empty()
+            if current_tick.is_multiple_of(def.tick_interval)
+                && !self.fluid_queues[kind.index()].is_empty()
             {
                 self.step_fluid_simulation(kind, def.step_budget);
             }

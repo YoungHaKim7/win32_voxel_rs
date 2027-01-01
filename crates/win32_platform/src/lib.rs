@@ -21,14 +21,14 @@ use windows::Win32::{
     UI::{
         HiDpi::{AdjustWindowRectExForDpi, GetDpiForSystem},
         WindowsAndMessaging::{
-            CS_HREDRAW, CS_OWNDC, CS_VREDRAW, CW_USEDEFAULT, CreateWindowExW, DefWindowProcW, DestroyWindow, DispatchMessageW, GWLP_USERDATA,
-            GetClientRect, GetWindowLongPtrW, HCURSOR, HICON, IDC_ARROW, IsIconic, IsWindow,
-            LoadCursorW, MSG, PM_REMOVE, PeekMessageW, PostQuitMessage, RegisterClassExW,
-            SW_SHOWNORMAL, SetWindowLongPtrW, SetWindowTextW, ShowWindow, TranslateMessage,
-            WHEEL_DELTA, WM_ACTIVATEAPP, WM_CLOSE, WM_DESTROY, WM_DPICHANGED, WM_INPUT, WM_KEYDOWN,
-            WM_KEYUP, WM_LBUTTONDOWN, WM_LBUTTONUP, WM_MOUSEMOVE, WM_MOUSEWHEEL, WM_QUIT,
-            WM_RBUTTONDOWN, WM_RBUTTONUP, WM_SIZE, WM_SYSKEYDOWN, WM_SYSKEYUP, WNDCLASSEXW,
-            WS_EX_APPWINDOW, WS_OVERLAPPEDWINDOW,
+            CS_HREDRAW, CS_OWNDC, CS_VREDRAW, CW_USEDEFAULT, CreateWindowExW, DefWindowProcW,
+            DestroyWindow, DispatchMessageW, GWLP_USERDATA, GetClientRect, GetWindowLongPtrW,
+            HCURSOR, HICON, IDC_ARROW, IsIconic, IsWindow, LoadCursorW, MSG, PM_REMOVE,
+            PeekMessageW, PostQuitMessage, RegisterClassExW, SW_SHOWNORMAL, SetWindowLongPtrW,
+            SetWindowTextW, ShowWindow, TranslateMessage, WHEEL_DELTA, WM_ACTIVATEAPP, WM_CLOSE,
+            WM_DESTROY, WM_DPICHANGED, WM_INPUT, WM_KEYDOWN, WM_KEYUP, WM_LBUTTONDOWN,
+            WM_LBUTTONUP, WM_MOUSEMOVE, WM_MOUSEWHEEL, WM_QUIT, WM_RBUTTONDOWN, WM_RBUTTONUP,
+            WM_SIZE, WM_SYSKEYDOWN, WM_SYSKEYUP, WNDCLASSEXW, WS_EX_APPWINDOW, WS_OVERLAPPEDWINDOW,
         },
     },
 };

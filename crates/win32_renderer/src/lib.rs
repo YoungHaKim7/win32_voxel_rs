@@ -30,8 +30,8 @@ mod tests {
         Direct3D::D3D11_PRIMITIVE_TOPOLOGY_TRIANGLELIST,
         Direct3D11::{
             D3D11_CLEAR_DEPTH, D3D11_COMPARISON_GREATER, D3D11_CULL_NONE,
-            D3D11_FILTER_MIN_MAG_MIP_POINT, D3D11_INPUT_ELEMENT_DESC,
-            D3D11_INPUT_PER_VERTEX_DATA, D3D11_TEXTURE_ADDRESS_WRAP, D3D11_VIEWPORT,
+            D3D11_FILTER_MIN_MAG_MIP_POINT, D3D11_INPUT_ELEMENT_DESC, D3D11_INPUT_PER_VERTEX_DATA,
+            D3D11_TEXTURE_ADDRESS_WRAP, D3D11_VIEWPORT,
         },
         Dxgi::Common::{
             DXGI_FORMAT_R32_UINT, DXGI_FORMAT_R32G32_FLOAT, DXGI_FORMAT_R32G32B32_FLOAT,
@@ -227,7 +227,13 @@ float4 smoke_frag(VertexOut input) : SV_Target {
             let vbs = [Some(mesh.vertex_buf.clone())];
             let strides = [mesh.vertex_stride];
             let offsets = [0u32];
-            dc.IASetVertexBuffers(0, 1, Some(vbs.as_ptr()), Some(strides.as_ptr()), Some(offsets.as_ptr()));
+            dc.IASetVertexBuffers(
+                0,
+                1,
+                Some(vbs.as_ptr()),
+                Some(strides.as_ptr()),
+                Some(offsets.as_ptr()),
+            );
             dc.IASetIndexBuffer(&mesh.index_buf, DXGI_FORMAT_R32_UINT, 0);
             dc.VSSetShader(&vs, None);
             dc.PSSetShader(&ps, None);

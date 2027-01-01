@@ -35,7 +35,10 @@ pub struct HarnessConfig {
 }
 
 #[derive(Parser, Debug)]
-#[command(name = "win32-voxel", about = "Windows Win32 + Direct3D 11 Voxel Game Engine")]
+#[command(
+    name = "win32-voxel",
+    about = "Windows Win32 + Direct3D 11 Voxel Game Engine"
+)]
 pub struct Cli {
     /// Which voxel world engine to run.
     #[arg(long, value_enum, default_value_t = WorldBackend::Aetherwork)]
