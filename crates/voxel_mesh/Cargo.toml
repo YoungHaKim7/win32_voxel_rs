@@ -1,0 +1,14 @@
+[package]
+name = "voxel_mesh"
+version = "0.4.1-alpha"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[lints]
+
+[dependencies]
+content_loader = { path = "../content_loader" }
+engine_core = { path = "../engine_core" }
+image = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

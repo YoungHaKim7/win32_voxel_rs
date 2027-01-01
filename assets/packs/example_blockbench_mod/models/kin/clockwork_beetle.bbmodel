@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free"
+  },
+  "name": "clockwork_beetle",
+  "resolution": { "width": 32, "height": 32 },
+  "textures": [
+    { "id": "0", "name": "copper_coil.png" },
+    { "id": "1", "name": "aether_crystal.png" }
+  ],
+  "elements": [
+    {
+      "name": "carapace",
+      "uuid": "beetle-body",
+      "from": [3, 3, 2],
+      "to": [13, 10, 14],
+      "origin": [8, 6, 8],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 }
+      }
+    },
+    {
+      "name": "head_horn",
+      "uuid": "beetle-head",
+      "from": [5, 4, 0],
+      "to": [11, 8, 3],
+      "origin": [8, 6, 2],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": 1 },
+        "up": { "uv": [0, 0, 16, 16], "texture": 1 }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "body",
+      "origin": [8, 4, 8],
+      "children": [
+        "beetle-body",
+        {
+          "name": "head",
+          "origin": [8, 6, 2],
+          "children": ["beetle-head"]
+        }
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "name": "walk",
+      "loop": "loop",
+      "length": 1.0,
+      "animators": {
+        "head-bob": {
+          "name": "head",
+          "keyframes": [
+            { "channel": "rotation", "time": 0.0, "data_points": [{ "x": -5, "y": 0, "z": 0 }] },
+            { "channel": "rotation", "time": 0.5, "data_points": [{ "x": 8, "y": 0, "z": 0 }] },
+            { "channel": "rotation", "time": 1.0, "data_points": [{ "x": -5, "y": 0, "z": 0 }] }
+          ]
+        }
+      }
+    }
+  ]
+}

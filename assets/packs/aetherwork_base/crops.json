@@ -1,0 +1,29 @@
+[
+  {
+    "id": "aetherwork:sun_wheat",
+    "seed_item_id": "aetherwork:sun_wheat_seeds",
+    "harvest_item_id": "aetherwork:sun_wheat_sheaf",
+    "harvest_count": 3,
+    "growth_ticks_per_stage": 60,
+    "max_stage": 4,
+    "hydrated_speed_multiplier": 1.75
+  },
+  {
+    "id": "aetherwork:storm_reed",
+    "seed_item_id": "aetherwork:storm_reed_spores",
+    "harvest_item_id": "aetherwork:storm_reed_fiber",
+    "harvest_count": 2,
+    "growth_ticks_per_stage": 80,
+    "max_stage": 3,
+    "hydrated_speed_multiplier": 2.0
+  },
+  {
+    "id": "aetherwork:frost_berry",
+    "seed_item_id": "aetherwork:frost_berry_cutting",
+    "harvest_item_id": "aetherwork:frost_berry",
+    "harvest_count": 4,
+    "growth_ticks_per_stage": 70,
+    "max_stage": 3,
+    "hydrated_speed_multiplier": 1.5
+  }
+]

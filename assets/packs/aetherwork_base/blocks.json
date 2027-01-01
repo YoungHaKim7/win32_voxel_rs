@@ -1,0 +1,51 @@
+[
+  {
+    "id": "aetherwork:brass_casing",
+    "name": "Brass Machine Casing",
+    "solid": true,
+    "opaque": true,
+    "hardness": 3.5
+  },
+  {
+    "id": "aetherwork:aether_glass",
+    "name": "Reinforced Aether Glass",
+    "solid": true,
+    "opaque": false,
+    "hardness": 2.0
+  },
+  {
+    "id": "aetherwork:storm_slate",
+    "name": "Storm-Hardened Slate",
+    "solid": true,
+    "opaque": true,
+    "hardness": 5.0
+  },
+  {
+    "id": "aetherwork:rich_loam",
+    "name": "Irrigated Loam Soil",
+    "solid": true,
+    "opaque": true,
+    "hardness": 0.8
+  },
+  {
+    "id": "aetherwork:copper_coil_block",
+    "name": "Wound Copper Coil Block",
+    "solid": true,
+    "opaque": true,
+    "hardness": 4.0
+  },
+  {
+    "id": "aetherwork:aether_crystal",
+    "name": "Luminous Aether Crystal",
+    "solid": true,
+    "opaque": false,
+    "hardness": 4.5
+  },
+  {
+    "id": "aetherwork:ice",
+    "name": "Glacial Ice",
+    "solid": true,
+    "opaque": false,
+    "hardness": 1.2
+  }
+]

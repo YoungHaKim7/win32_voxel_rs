@@ -1,0 +1,28 @@
+[package]
+name = "win32_renderer"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+
+[lints]
+
+[features]
+default = ["aetherwork", "veloren"]
+aetherwork = ["dep:voxel_mesh"]
+veloren = ["dep:veloren_mesh", "dep:vek"]
+
+[dependencies]
+image = { workspace = true }
+tracing = { workspace = true }
+vek = { workspace = true, optional = true }
+veloren_mesh = { path = "../veloren_mesh", optional = true }
+voxel_mesh = { path = "../voxel_mesh", optional = true }
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Direct3D_Fxc",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+] }
+windows-core = { workspace = true }

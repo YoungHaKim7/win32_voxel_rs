@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "aether_orrery",
+  "resolution": { "width": 16, "height": 16 },
+  "textures": [
+    { "id": "0", "name": "brass_casing.png" },
+    { "id": "1", "name": "aether_crystal.png" }
+  ],
+  "elements": [
+    {
+      "name": "base_plinth",
+      "uuid": "orrery-base",
+      "from": [2, 0, 2],
+      "to": [14, 3, 14],
+      "origin": [8, 1.5, 8],
+      "rotation": [0, 0, 0],
+      "faces": {
+        "north": { "uv": [2, 13, 14, 16], "texture": 0 },
+        "south": { "uv": [2, 13, 14, 16], "texture": 0 },
+        "east": { "uv": [2, 13, 14, 16], "texture": 0 },
+        "west": { "uv": [2, 13, 14, 16], "texture": 0 },
+        "up": { "uv": [2, 2, 14, 14], "texture": 0 },
+        "down": { "uv": [2, 2, 14, 14], "texture": 0 }
+      }
+    },
+    {
+      "name": "tilted_ring",
+      "uuid": "orrery-ring",
+      "from": [3, 6, 7],
+      "to": [13, 14, 9],
+      "origin": [8, 10, 8],
+      "rotation": [22.5, 35, 0],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 }
+      }
+    },
+    {
+      "name": "aether_core",
+      "uuid": "orrery-core",
+      "from": [6, 8, 6],
+      "to": [10, 12, 10],
+      "origin": [8, 10, 8],
+      "rotation": [0, 45, 0],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": 1 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 1 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 1 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 1 },
+        "up": { "uv": [0, 0, 16, 16], "texture": 1 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 1 }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "root",
+      "origin": [8, 0, 8],
+      "rotation": [0, 0, 0],
+      "children": [
+        "orrery-base",
+        {
+          "name": "gimbal",
+          "origin": [8, 10, 8],
+          "rotation": [0, 0, 0],
+          "children": ["orrery-ring", "orrery-core"]
+        }
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "name": "spin",
+      "loop": "loop",
+      "length": 4.0,
+      "animators": {
+        "gimbal-anim": {
+          "name": "gimbal",
+          "keyframes": [
+            { "channel": "rotation", "time": 0.0, "data_points": [{ "x": 0, "y": 0, "z": 0 }] },
+            { "channel": "rotation", "time": 4.0, "data_points": [{ "x": 0, "y": 360, "z": 0 }] }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "example_blockbench_mod:craft_aether_orrery",
+    "name": "Craft Aether Orrery",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Machinery",
+    "tier": 2,
+    "duration_ticks": 40,
+    "inputs": [
+      { "item_id": "aetherwork:brass_casing", "count": 2 },
+      { "item_id": "aetherwork:aether_crystal", "count": 1 }
+    ],
+    "outputs": [
+      { "item_id": "example_blockbench_mod:aether_orrery", "count": 1, "chance": 1.0 }
+    ]
+  }
+]

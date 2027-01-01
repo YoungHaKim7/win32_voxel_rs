@@ -1,0 +1,4 @@
+[env]
+CARGO_WORKSPACE_DIR = { value = "", relative = true }
+VELOREN_ASSETS = { value = "assets", relative = true }
+VELOREN_GIT_VERSION = "/00000000/0"

@@ -1,0 +1,30 @@
+[
+  {
+    "season": "Spring",
+    "crop_growth_multiplier": 1.2,
+    "tornado_warning_chance_pct": 8,
+    "hurricane_chance_pct": 0,
+    "blizzard_chance_pct": 0
+  },
+  {
+    "season": "Summer",
+    "crop_growth_multiplier": 1.35,
+    "tornado_warning_chance_pct": 6,
+    "hurricane_chance_pct": 7,
+    "blizzard_chance_pct": 0
+  },
+  {
+    "season": "Autumn",
+    "crop_growth_multiplier": 0.9,
+    "tornado_warning_chance_pct": 4,
+    "hurricane_chance_pct": 5,
+    "blizzard_chance_pct": 2
+  },
+  {
+    "season": "Winter",
+    "crop_growth_multiplier": 0.35,
+    "tornado_warning_chance_pct": 0,
+    "hurricane_chance_pct": 0,
+    "blizzard_chance_pct": 20
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "target_id": "example_blockbench_mod:aether_orrery",
+    "model_path": "models/blocks/aether_orrery.bbmodel",
+    "scale": 1.0,
+    "y_offset": 0.0,
+    "default_texture": "brass_casing"
+  },
+  {
+    "target_id": "example_blockbench_mod:brass_pedestal",
+    "model_path": "models/blocks/brass_pedestal.json",
+    "scale": 1.0,
+    "y_offset": 0.0,
+    "default_texture": "brass_casing"
+  },
+  {
+    "target_id": "example_blockbench_mod:clockwork_beetle",
+    "model_path": "models/kin/clockwork_beetle.bbmodel",
+    "scale": 0.85,
+    "y_offset": 0.0,
+    "default_texture": "copper_coil"
+  }
+]

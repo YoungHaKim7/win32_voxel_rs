@@ -1,0 +1,12 @@
+[
+  {
+    "id": "aetherwork:brass_steam_dynamo",
+    "ku_per_rpm": 4.0,
+    "watts_per_rpm": 12.5
+  },
+  {
+    "id": "aetherwork:aether_turbine_generator",
+    "ku_per_rpm": 6.0,
+    "watts_per_rpm": 24.0
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "example_blockbench_mod:aether_orrery",
+    "name": "Aether Orrery",
+    "short_code": "ORR",
+    "category": "Machinery",
+    "stack_size": 64,
+    "placeable_block": "example_blockbench_mod:aether_orrery",
+    "swatch_rgba": [0.92, 0.74, 0.30, 1.0],
+    "description": "Precision brass celestial instrument modeled directly in Blockbench (.bbmodel).",
+    "tags": ["machinery", "blockbench", "example"]
+  }
+]

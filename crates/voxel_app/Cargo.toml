@@ -1,0 +1,57 @@
+[package]
+name = "voxel_app"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+
+[lints]
+
+[[bin]]
+name = "win32-voxel"
+path = "src/main.rs"
+
+[features]
+default = ["aetherwork", "veloren"]
+aetherwork = [
+    "win32_renderer/aetherwork",
+    "dep:voxel_mesh",
+    "dep:engine_core",
+    "dep:content_loader",
+    "dep:aetherwork_net",
+]
+veloren = [
+    "win32_renderer/veloren",
+    "dep:veloren_mesh",
+    "dep:veloren-common",
+    "dep:veloren-common-state",
+    "dep:veloren-common-systems",
+    "dep:veloren-network",
+    "dep:veloren-world",
+    "dep:specs",
+    "dep:vek",
+    "dep:serde",
+    "dep:tokio",
+]
+
+[dependencies]
+aetherwork_net = { path = "../aetherwork_net", optional = true }
+clap = { workspace = true }
+content_loader = { path = "../content_loader", optional = true }
+crossbeam-channel = { workspace = true }
+engine_core = { path = "../engine_core", optional = true }
+rayon = { workspace = true }
+serde = { workspace = true, optional = true }
+specs = { workspace = true, optional = true }
+tokio = { workspace = true, features = ["rt-multi-thread", "net", "time"], optional = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+vek = { workspace = true, optional = true }
+veloren-common = { path = "../veloren-common", optional = true }
+veloren-common-state = { path = "../veloren-common/state", optional = true }
+veloren-common-systems = { path = "../veloren-common/systems", optional = true }
+veloren-network = { path = "../veloren-network", optional = true }
+veloren-world = { path = "../veloren-world", optional = true }
+veloren_mesh = { path = "../veloren_mesh", optional = true }
+voxel_mesh = { path = "../voxel_mesh", optional = true }
+win32_platform = { path = "../win32_platform" }
+win32_renderer = { path = "../win32_renderer" }

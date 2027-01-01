@@ -1,0 +1,20 @@
+[
+  {
+    "id": "aetherwork:aegis_dome",
+    "radius_blocks": 32.0,
+    "base_watts_per_tick": 300.0,
+    "severe_storm_extra_watts": 700.0,
+    "shields_wind": true,
+    "shields_lightning": true,
+    "shields_frost": true
+  },
+  {
+    "id": "aetherwork:aether_bastion_dome",
+    "radius_blocks": 64.0,
+    "base_watts_per_tick": 650.0,
+    "severe_storm_extra_watts": 1400.0,
+    "shields_wind": true,
+    "shields_lightning": true,
+    "shields_frost": true
+  }
+]

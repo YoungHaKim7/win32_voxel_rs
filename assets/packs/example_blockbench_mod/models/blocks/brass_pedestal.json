@@ -1,0 +1,48 @@
+{
+  "textures": {
+    "0": "aetherwork:brass_casing",
+    "1": "aetherwork:storm_slate"
+  },
+  "elements": [
+    {
+      "name": "pedestal_foot",
+      "from": [2, 0, 2],
+      "to": [14, 3, 14],
+      "faces": {
+        "north": { "uv": [0, 13, 16, 16], "texture": "#1" },
+        "south": { "uv": [0, 13, 16, 16], "texture": "#1" },
+        "east": { "uv": [0, 13, 16, 16], "texture": "#1" },
+        "west": { "uv": [0, 13, 16, 16], "texture": "#1" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#1" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#1" }
+      }
+    },
+    {
+      "name": "pedestal_column",
+      "from": [5, 3, 5],
+      "to": [11, 13, 11],
+      "rotation": { "origin": [8, 8, 8], "axis": "y", "angle": 45 },
+      "faces": {
+        "north": { "uv": [4, 0, 12, 16], "texture": "#0" },
+        "south": { "uv": [4, 0, 12, 16], "texture": "#0" },
+        "east": { "uv": [4, 0, 12, 16], "texture": "#0" },
+        "west": { "uv": [4, 0, 12, 16], "texture": "#0" },
+        "up": { "uv": [4, 4, 12, 12], "texture": "#0" },
+        "down": { "uv": [4, 4, 12, 12], "texture": "#0" }
+      }
+    },
+    {
+      "name": "pedestal_top",
+      "from": [3, 13, 3],
+      "to": [13, 16, 13],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 4], "texture": "#0" },
+        "south": { "uv": [0, 0, 16, 4], "texture": "#0" },
+        "east": { "uv": [0, 0, 16, 4], "texture": "#0" },
+        "west": { "uv": [0, 0, 16, 4], "texture": "#0" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#0" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#0" }
+      }
+    }
+  ]
+}

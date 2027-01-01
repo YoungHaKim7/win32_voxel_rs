@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "events": {
+    "footstep_stone": "footstep_stone.wav",
+    "footstep_grass": "footstep_grass.wav",
+    "footstep_sand": "footstep_sand.wav",
+    "footstep_snow": "footstep_snow.wav",
+    "footstep_water": "footstep_water.wav",
+    "block_break": "block_break.wav",
+    "block_place": "block_place.wav",
+    "ui_click": "ui_click.wav",
+    "orb_scan": "orb_scan.wav",
+    "battle_hit": "battle_hit.wav",
+    "ambience_wind": "ambience_wind.wav",
+    "ambience_stream": "ambience_stream.wav",
+    "ambience_ocean": "ambience_ocean.wav",
+    "ambience_cave": "ambience_cave.wav"
+  }
+}

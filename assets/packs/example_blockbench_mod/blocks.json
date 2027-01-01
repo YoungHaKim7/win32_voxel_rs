@@ -1,0 +1,23 @@
+[
+  {
+    "id": "example_blockbench_mod:aether_orrery",
+    "name": "Aether Orrery",
+    "solid": true,
+    "opaque": false,
+    "hardness": 3.0,
+    "light_emission": 8,
+    "preferred_tool": "pickaxe",
+    "texture": "brass_casing",
+    "custom_model": true
+  },
+  {
+    "id": "example_blockbench_mod:brass_pedestal",
+    "name": "Brass Pedestal",
+    "solid": true,
+    "opaque": false,
+    "hardness": 2.5,
+    "preferred_tool": "pickaxe",
+    "texture": "brass_casing",
+    "custom_model": true
+  }
+]

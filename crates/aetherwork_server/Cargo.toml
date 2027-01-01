@@ -1,0 +1,21 @@
+[package]
+name = "aetherwork_server"
+version = "0.4.1-alpha"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[[bin]]
+name = "Aetherwork_Server"
+path = "src/main.rs"
+
+[dependencies]
+aetherwork_net = { path = "../aetherwork_net" }
+content_loader = { path = "../content_loader" }
+engine_core = { path = "../engine_core" }
+rayon = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+world_save = { path = "../world_save" }
+
+[lints]
+

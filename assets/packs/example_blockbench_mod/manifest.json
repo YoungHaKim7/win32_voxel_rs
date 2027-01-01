@@ -1,0 +1,11 @@
+{
+  "id": "example_blockbench_mod",
+  "name": "Aetherwork Blockbench Example Mod",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "authors": ["Aetherwork Team"],
+  "description": "Reference mod pack showing Blockbench .bbmodel, Blockbench .json, Wavefront .obj, custom items, and recipes.",
+  "min_engine_version": "0.1.0",
+  "dependencies": ["aetherwork_base"],
+  "load_order": 10
+}

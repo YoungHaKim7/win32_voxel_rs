@@ -1,0 +1,164 @@
+[workspace]
+resolver = "3"
+members = [
+    # Aetherwork core, persistence & multiplayer server/net
+    "crates/content_loader",
+    "crates/engine_core",
+    "crates/world_save",
+    "crates/aetherwork_net",
+    "crates/aetherwork_server",
+    # Lifted CPU meshing + Windows Win32 / Direct3D 11 engine crates
+    "crates/voxel_mesh",
+    "crates/veloren_mesh",
+    "crates/win32_platform",
+    "crates/win32_renderer",
+    "crates/voxel_app",
+    # Veloren core, ECS, game state, systems, networking & worldgen
+    "crates/veloren-common",
+    "crates/veloren-common/assets",
+    "crates/veloren-common/base",
+    "crates/veloren-common/dynlib",
+    "crates/veloren-common/ecs",
+    "crates/veloren-common/frontend",
+    "crates/veloren-common/i18n",
+    "crates/veloren-common/net",
+    "crates/veloren-common/state",
+    "crates/veloren-common/systems",
+    "crates/veloren-network",
+    "crates/veloren-network/protocol",
+    "crates/veloren-world",
+]
+default-members = [
+    "crates/voxel_mesh",
+    "crates/veloren_mesh",
+    "crates/win32_platform",
+    "crates/win32_renderer",
+    "crates/voxel_app",
+]
+
+# Veloren crates inherit these workspace package settings (Aetherwork crates set
+# edition = "2021" and MIT OR Apache-2.0 explicitly in their own manifests).
+[workspace.package]
+version = "0.18.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+
+[workspace.lints]
+rust.rust_2024_compatibility = { level = "warn", priority = 0 }
+rust.if_let_rescope = { level = "allow", priority = 1 }
+rust.tail_expr_drop_order = { level = "allow", priority = 1 }
+rust.edition_2024_expr_fragment_specifier = { level = "allow", priority = 1 }
+rust.keyword_idents_2024 = { level = "allow", priority = 1 }
+
+[workspace.lints.clippy]
+unnecessary_map_or = "allow"
+collapsible_match = "allow"
+manual_option_zip = "allow"
+
+[profile.dev]
+opt-level = 1
+overflow-checks = true
+debug-assertions = true
+incremental = true
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.dev.package."veloren-world"]
+opt-level = 2
+
+[profile.dev.package."veloren-common"]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+overflow-checks = false
+debug-assertions = false
+lto = "thin"
+
+[workspace.dependencies]
+# Microsoft official `windows` crate family (0.101) for Win32, Direct3D 11, DXGI, FXC & WebView
+windows = "0.101"
+windows-core = "0.101"
+windows-window = "0.101"
+windows-webview = "0.101"
+
+# Shared & Veloren workspace dependencies
+ahash = { version = "0.8" }
+async-trait = "0.1.42"
+atomic_refcell = "0.1.13"
+bincode = { version = "2", features = ["serde"] }
+bitflags = { version = "2.2.1" }
+clap = { version = "4.2", features = ["derive", "env"] }
+chrono = { version = "0.4.24", default-features = false, features = [
+    "clock",
+    "std",
+    "wasmbind",
+    "serde",
+] }
+chrono-tz = { version = "0.10", features = ["serde"] }
+criterion = { version = "0.8", default-features = false, features = [
+    "rayon",
+    "cargo_bench_support",
+] }
+crossbeam-channel = { version = "0.5.15" }
+crossbeam-utils = { version = "0.8.7" }
+enum-map = { version = "3.0" }
+enumset = "1.1.3"
+futures-util = { version = "0.3.7", default-features = false }
+fxhash = { version = "0.2.1" }
+hashbrown = { version = "0.17", default-features = false, features = [
+    "rayon",
+    "serde",
+    "nightly",
+    "default-hasher",
+    "inline-more",
+    "equivalent",
+] }
+hex = "0.4.3"
+inline_tweak = { version = "1.0.8" }
+image = { version = "0.25", default-features = false, features = ["png"] }
+itertools = { version = "0.14" }
+kiddo = { version = "6", default-features = false, features = ["multi-threaded"] }
+lazy_static = "1.4.0"
+noise = { version = "0.9", default-features = false }
+num = { version = "0.4" }
+num-traits = { version = "0.2" }
+ordered-float = { version = "5", default-features = true }
+prometheus = { version = "0.14", default-features = false }
+prometheus-hyper = "0.2.1"
+rand = { version = "0.10", features = ["alloc"] }
+rand_chacha = { version = "0.10" }
+rayon = { version = "1.10" }
+ron = { version = "0.12", default-features = false, features = ["std"] }
+rustls = { version = "0.23", default-features = false, features = ["std"] }
+rusqlite = { version = "0.37", features = [
+    "array",
+    "vtab",
+    "bundled",
+    "trace",
+] }
+serde = { version = "1.0.118", features = ["derive"] }
+serde_json = { version = "1.0.50" }
+sha2 = "0.11"
+signal-hook = "0.4.3"
+slab = { version = "0.4.2" }
+slotmap = { version = "1.0", features = ["serde"] }
+specs = { version = "0.20", features = ["nightly"] }
+strum = { version = "0.28", features = ["derive"] }
+thread-priority = { version = "3.0.0" }
+tokio = { version = "1.44", default-features = false, features = ["rt"] }
+tracing = { version = "0.1" }
+tracing-subscriber = { version = "0.3.22", default-features = false, features = [
+    "ansi",
+    "env-filter",
+    "fmt",
+    "smallvec",
+    "time",
+] }
+vek = { version = "0.17.0", features = ["serde", "mint"] }
+quinn = { version = "0.11" }
+
+[patch.crates-io]
+# Veloren specs patch (nightly support)
+specs = { git = "https://github.com/amethyst/specs.git", rev = "4e2da1df29ee840baa9b936593c45592b7c9ae27" }

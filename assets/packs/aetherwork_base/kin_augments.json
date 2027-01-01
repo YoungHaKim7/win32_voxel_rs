@@ -1,0 +1,927 @@
+[
+  {
+    "species_id": "aetherwork:mossling",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:briarback",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:elderbloom",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:cinderkit",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:pyrelynx",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:calderarch",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:tide_otter",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:surge_marten",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:galefin",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:silk_grub",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:chrysal_pod",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:aegis_moth",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:thorn_larva",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:iron_husk",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:lance_hornet",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:zephyr_owl",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:squall_hawk",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:tempest_roc",
+    "kind": "LightningHarvest",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:volt_hare",
+    "kind": "LightningHarvest",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:spark_jackal",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:beaklet",
+    "kind": "LightningHarvest",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:gale_condor",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:ember_adder",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:magma_cobra",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:spark_pip",
+    "kind": "LightningHarvest",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:arc_stoat",
+    "kind": "LightningHarvest",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:dune_scorp",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:obsidian_scorp",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:frost_burrow",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:rime_badger",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:glacier_queen",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:iron_burrow",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:crag_boar",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:bastion_king",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:luna_wisp",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:astral_sprite",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:rime_fox",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:aurora_fox",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:petal_puff",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:chime_bell",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:cave_flutter",
+    "kind": "LightningHarvest",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:dusk_fang",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:dew_sprout",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:mire_petal",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:sunburst_bloom",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:canopy_dart",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:emerald_wyvern",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:dusk_gnat",
+    "kind": "LightningHarvest",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:phosphor_moth",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:loam_mole",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:tremor_trio",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:brass_kitten",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:gilded_panther",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:eddy_bill",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:cataract_drake",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:scrap_chimp",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:brawl_mandrill",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:ember_pup",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:solar_hound",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:pond_tadpole",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:swirl_toad",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:tsunami_brawler",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:rune_mote",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:glyph_sage",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:aether_archon",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:pebble_kin",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:anvil_titan",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:colossus_prime",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:snap_bud",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:pitcher_stalk",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:maw_bloom",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:brine_bell",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:abyss_medusa",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:slate_chunk",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:basalt_roll",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:caldera_golem",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:cinder_colt",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:flare_stallion",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:tide_sloth",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:coral_hermit",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:coil_orb",
+    "kind": "LightningHarvest",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:dynamo_cluster",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:reed_duelist",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:steppe_runner",
+    "kind": "LightningHarvest",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:gale_strider",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:slush_pup",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:glacial_walrus",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:bog_ooze",
+    "kind": "LightningHarvest",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:tar_leviathan",
+    "kind": "LightningHarvest",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:shell_clasp",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:frost_spired_clam",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:mist_specter",
+    "kind": "LightningHarvest",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:hex_wraith",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:void_reaper",
+    "kind": "LightningHarvest",
+    "magnitude": 0.4
+  },
+  {
+    "species_id": "aetherwork:quartz_wyrm",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:mist_tapir",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:lantern_seer",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:shingle_crab",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:tide_pincer",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:spark_cell",
+    "kind": "LightningHarvest",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:surge_core",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:orchard_pod",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:canopy_palm",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:canyon_cub",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:cairn_warden",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:whirlwind_strider",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:iron_boxer",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:bayou_newt",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:soot_puff",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:sulfur_cloud",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:iron_horn",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:siege_rhino",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:nectar_sprite",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:bramble_mass",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:plate_matron",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:coral_seahorse",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:coral_seadragon",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:fin_dancer",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:monarch_koi",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:prism_star",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:astral_star",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:prism_jester",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:scythe_mantis",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:blizzard_siren",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:tesla_ogre",
+    "kind": "LightningHarvest",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:kiln_fiend",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:antler_beetle",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:stampede_bull",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:river_carp",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:storm_serpent",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.4
+  },
+  {
+    "species_id": "aetherwork:glacier_plesio",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:prism_slime",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:prism_ferret",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:mist_lynx",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:spark_caracal",
+    "kind": "LightningHarvest",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:hearth_jackal",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:brass_automaton",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:spiral_fossil",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:abyss_ammonite",
+    "kind": "ThermalOutput",
+    "magnitude": 0.4
+  },
+  {
+    "species_id": "aetherwork:slate_scute",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:scythe_carapace",
+    "kind": "ThermalOutput",
+    "magnitude": 0.4
+  },
+  {
+    "species_id": "aetherwork:sky_pterosaur",
+    "kind": "ThermalOutput",
+    "magnitude": 0.4
+  },
+  {
+    "species_id": "aetherwork:slumber_colossus",
+    "kind": "ThermalOutput",
+    "magnitude": 0.4
+  },
+  {
+    "species_id": "aetherwork:boreal_seraph",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.55
+  },
+  {
+    "species_id": "aetherwork:tempest_sovereign",
+    "kind": "LightningHarvest",
+    "magnitude": 0.55
+  },
+  {
+    "species_id": "aetherwork:solar_phoenix",
+    "kind": "ThermalOutput",
+    "magnitude": 0.55
+  },
+  {
+    "species_id": "aetherwork:wyrmling",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:sky_serpent",
+    "kind": "ThermalOutput",
+    "magnitude": 0.4
+  },
+  {
+    "species_id": "aetherwork:sovereign_drake",
+    "kind": "ThermalOutput",
+    "magnitude": 0.4
+  },
+  {
+    "species_id": "aetherwork:spire_sovereign",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.55
+  },
+  {
+    "species_id": "aetherwork:astral_origin",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.55
+  },
+  {
+    "species_id": "aetherwork:prism_manta",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:kelp_turtle",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:lumina_squid",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:vesper_kraken",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.38
+  },
+  {
+    "species_id": "aetherwork:brimstone_baleen",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:glacier_narwhal",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:pelagic_singer",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:lotus_terrapin",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:brine_skate",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:cascade_darter",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:hoarfrost_stag",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:permafrost_titan",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:snow_weaver",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:glacier_puffin",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:icicle_tortoise",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:winter_hare",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:magma_tortoise",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:cinder_weaver",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:basalt_bront",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:sulfur_newt",
+    "kind": "ThermalOutput",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:glass_stalker",
+    "kind": "LightningHarvest",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:mirage_gazelle",
+    "kind": "LightningHarvest",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:ochre_wyvern",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:pyro_serpent",
+    "kind": "ThermalOutput",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:arcology_sentinel",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:relay_drone",
+    "kind": "LightningHarvest",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:conduit_crawler",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:forge_automaton",
+    "kind": "ThermalOutput",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:canopy_titan",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:driftwing_ray",
+    "kind": "LightningHarvest",
+    "magnitude": 0.32
+  },
+  {
+    "species_id": "aetherwork:amber_spinner",
+    "kind": "CropAndCargoBoost",
+    "magnitude": 0.2
+  },
+  {
+    "species_id": "aetherwork:geode_crawler",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.25
+  },
+  {
+    "species_id": "aetherwork:crystal_longneck",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.38
+  },
+  {
+    "species_id": "aetherwork:surge_warden",
+    "kind": "ShieldEfficiency",
+    "magnitude": 0.45
+  }
+]

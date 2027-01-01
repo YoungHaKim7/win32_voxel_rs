@@ -1,0 +1,2787 @@
+[
+  {
+    "id": "aetherwork:saw_timber_planks",
+    "name": "Saw Timber Planks",
+    "machine_id": "aetherwork:hand",
+    "category": "Building",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_log",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 4,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Splits a felled Timber Log into four sturdy building planks by hand."
+  },
+  {
+    "id": "aetherwork:saw_redwood_planks",
+    "name": "Saw Redwood Planks",
+    "machine_id": "aetherwork:hand",
+    "category": "Building",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:redwood_log",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 6,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Splits a dense Giant Redwood Log into six sturdy building planks."
+  },
+  {
+    "id": "aetherwork:bundle_bamboo_planks",
+    "name": "Bind Bamboo Planks",
+    "machine_id": "aetherwork:hand",
+    "category": "Building",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:bamboo_culm",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Lashes four harvested Bamboo Culms into usable construction planks."
+  },
+  {
+    "id": "aetherwork:craft_workbench",
+    "name": "Craft Workbench",
+    "machine_id": "aetherwork:hand",
+    "category": "Station",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:workbench",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Assembles a sturdy in-world Workbench. Place and interact (or stand nearby) to unlock workshop crafting."
+  },
+  {
+    "id": "aetherwork:craft_aether_torch",
+    "name": "Bind Aether Torches",
+    "machine_id": "aetherwork:hand",
+    "category": "Light",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:storm_reed_fiber",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aether_torch",
+        "count": 6,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Soaks seasoned timber staves in luminous reed resin for six bright torches."
+  },
+  {
+    "id": "aetherwork:craft_coal_aether_torch",
+    "name": "Bind Coal Torches",
+    "machine_id": "aetherwork:hand",
+    "category": "Light",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:aether_coal",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aether_torch",
+        "count": 6,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Packs volatile Aether Coal onto timber staves for six long-burning torches."
+  },
+  {
+    "id": "aetherwork:craft_millstone",
+    "name": "Build Millstone",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Station",
+    "tier": 1,
+    "duration_ticks": 20,
+    "inputs": [
+      {
+        "item_id": "aetherwork:storm_slate",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:millstone",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Dresses heavy Storm Slate grinding wheels on a timber frame to unlock Milling recipes."
+  },
+  {
+    "id": "aetherwork:craft_loom",
+    "name": "Build Loom",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Station",
+    "tier": 1,
+    "duration_ticks": 20,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:storm_reed_fiber",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:loom",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Strings a reed-heddle timber Loom frame to weave mesh, yarn, and sails."
+  },
+  {
+    "id": "aetherwork:craft_arc_furnace",
+    "name": "Build Arc Furnace",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Station",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:storm_slate",
+        "count": 6
+      },
+      {
+        "item_id": "aetherwork:river_gravel",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:arc_furnace",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Constructs a refractory Storm Slate hearth to smelt raw ores, glass, and alloys."
+  },
+  {
+    "id": "aetherwork:craft_mixer_vat",
+    "name": "Build Mixer Vat",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Station",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:storm_slate",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:mixer_vat",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Coopered mixing vat for blending elixirs, glaze, batter, and Kin feed."
+  },
+  {
+    "id": "aetherwork:craft_portable_workbench",
+    "name": "Craft Portable Workbench",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Station",
+    "tier": 2,
+    "duration_ticks": 45,
+    "inputs": [
+      {
+        "item_id": "aetherwork:workbench",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:insulated_aether_mesh",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:portable_workbench",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Builds a compact brass-geared bench that unlocks Workbench recipes anywhere you carry it."
+  },
+  {
+    "id": "aetherwork:craft_portable_millstone",
+    "name": "Craft Portable Millstone",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Station",
+    "tier": 2,
+    "duration_ticks": 45,
+    "inputs": [
+      {
+        "item_id": "aetherwork:millstone",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:portable_millstone",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Gear-driven hand quern that unlocks Millstone recipes anywhere in your pack."
+  },
+  {
+    "id": "aetherwork:craft_portable_loom",
+    "name": "Craft Portable Loom",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Station",
+    "tier": 2,
+    "duration_ticks": 45,
+    "inputs": [
+      {
+        "item_id": "aetherwork:loom",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:insulated_aether_mesh",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:portable_loom",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Folding tension-frame Loom that unlocks weaving recipes while traveling."
+  },
+  {
+    "id": "aetherwork:craft_portable_mixer_vat",
+    "name": "Craft Portable Mixer Vat",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Station",
+    "tier": 2,
+    "duration_ticks": 45,
+    "inputs": [
+      {
+        "item_id": "aetherwork:mixer_vat",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:aether_glass",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:portable_mixer_vat",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Sealed brass-agitated Flask Vat that unlocks Mixer recipes on the move."
+  },
+  {
+    "id": "aetherwork:craft_portable_furnace",
+    "name": "Craft Portable Arc Furnace",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Station",
+    "tier": 2,
+    "duration_ticks": 45,
+    "inputs": [
+      {
+        "item_id": "aetherwork:arc_furnace",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:insulated_aether_mesh",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:portable_furnace",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Insulated pocket crucible that unlocks Arc Furnace smelting anywhere you carry it."
+  },
+  {
+    "id": "aetherwork:craft_aether_orb",
+    "name": "Forge Aether Orbs",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kin Care",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aether_orb",
+        "count": 4,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Assembles four resonant Aether Orbs for bonding with wild Kin."
+  },
+  {
+    "id": "aetherwork:craft_copper_coil",
+    "name": "Wind Copper Coil",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Power",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:copper_coil_block",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Winds conductive copper around a brass core for outpost grids."
+  },
+  {
+    "id": "aetherwork:assemble_brass_casing",
+    "name": "Assemble Brass Casing",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Building",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:brass_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Clads timber framing in storm-resistant alloyed brass plates."
+  },
+  {
+    "id": "aetherwork:craft_brass_gear",
+    "name": "Mill Brass Gears",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Components",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:brass_ingot",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Cuts precision interlocking brass gears for high-tier tools and machines."
+  },
+  {
+    "id": "aetherwork:craft_windmill_bearing",
+    "name": "Assemble Zephyr Rotor Hub",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:windmill_bearing",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Mounts a geared iron axle inside a brass housing to drive a Zephyr Rotor."
+  },
+  {
+    "id": "aetherwork:craft_windmill_sail",
+    "name": "Weave Canvas Vanes",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:storm_reed_fiber",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:windmill_sail",
+        "count": 4,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Braces woven storm-reed canvas across timber spars to catch high-altitude wind."
+  },
+  {
+    "id": "aetherwork:craft_water_wheel",
+    "name": "Assemble Hydro Turbine",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:water_wheel",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Balances copper-bound paddles around a geared brass hub to harvest flowing rivers."
+  },
+  {
+    "id": "aetherwork:craft_mechanical_press",
+    "name": "Forge Stamping Ram",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:mechanical_press",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Forges a heavy iron stamping ram driven by a geared brass housing."
+  },
+  {
+    "id": "aetherwork:compact_gravel_to_slate",
+    "name": "Dress Storm Slate",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Building",
+    "tier": 1,
+    "duration_ticks": 15,
+    "inputs": [
+      {
+        "item_id": "aetherwork:river_gravel",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:storm_slate",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Compresses rough river gravel into solid Storm-Hardened Slate blocks."
+  },
+  {
+    "id": "aetherwork:craft_slate_pickaxe",
+    "name": "Craft Slate Pickaxe",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Tools",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:storm_slate",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:slate_pickaxe",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Knaps a chipped slate pickaxe capable of mining Copper and Zinc seams."
+  },
+  {
+    "id": "aetherwork:craft_copper_pickaxe",
+    "name": "Forge Copper Pickaxe",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Tools",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:copper_pickaxe",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Tempered copper pickaxe able to extract Iron and Gold veins."
+  },
+  {
+    "id": "aetherwork:craft_iron_pickaxe",
+    "name": "Forge Iron Pickaxe",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Tools",
+    "tier": 2,
+    "duration_ticks": 35,
+    "inputs": [
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:iron_pickaxe",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Reinforced iron pickaxe tough enough to shatter Aetherium and Aether Crystals."
+  },
+  {
+    "id": "aetherwork:craft_aetherium_pickaxe",
+    "name": "Forge Aetherium Pickaxe",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Tools",
+    "tier": 3,
+    "duration_ticks": 50,
+    "inputs": [
+      {
+        "item_id": "aetherwork:aetherium_ingot",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aetherium_pickaxe",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Luminous masterwork pickaxe that illuminates tunnels and triples ore yields."
+  },
+  {
+    "id": "aetherwork:craft_slate_axe",
+    "name": "Craft Slate Axe",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Tools",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:storm_slate",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:slate_axe",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Heavy slate hatchet that fells timber faster with bonus logs."
+  },
+  {
+    "id": "aetherwork:craft_copper_axe",
+    "name": "Forge Copper Axe",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Tools",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:copper_axe",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Balanced copper woodsman axe for rapid timber harvesting."
+  },
+  {
+    "id": "aetherwork:craft_iron_axe",
+    "name": "Forge Iron Axe",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Tools",
+    "tier": 2,
+    "duration_ticks": 35,
+    "inputs": [
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:iron_axe",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Hardened iron broad-axe yielding +2 bonus timber per tree."
+  },
+  {
+    "id": "aetherwork:craft_aetherium_axe",
+    "name": "Forge Aetherium Axe",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Tools",
+    "tier": 3,
+    "duration_ticks": 50,
+    "inputs": [
+      {
+        "item_id": "aetherwork:aetherium_ingot",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aetherium_axe",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Arc-honed Aetherium great-axe that glows in dark forests."
+  },
+  {
+    "id": "aetherwork:craft_slate_spear",
+    "name": "Craft Slate Spear",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Combat",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:storm_slate",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:slate_spear",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Simple slate-tipped hunting spear for early defense."
+  },
+  {
+    "id": "aetherwork:forge_copper_spear",
+    "name": "Forge Copper Spear",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Combat",
+    "tier": 1,
+    "duration_ticks": 40,
+    "inputs": [
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:copper_spear",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Hammers a sturdy copper spearhead onto a seasoned timber shaft."
+  },
+  {
+    "id": "aetherwork:forge_brass_halberd",
+    "name": "Forge Brass Halberd",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Combat",
+    "tier": 2,
+    "duration_ticks": 45,
+    "inputs": [
+      {
+        "item_id": "aetherwork:brass_ingot",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:brass_halberd",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Long-reach alloyed brass polearm balanced for sweeping strikes."
+  },
+  {
+    "id": "aetherwork:forge_iron_broadsword",
+    "name": "Forge Iron Broadsword",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Combat",
+    "tier": 2,
+    "duration_ticks": 55,
+    "inputs": [
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:iron_broadsword",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Full-tang forged iron blade capable of fending off deep-cavern Kin."
+  },
+  {
+    "id": "aetherwork:forge_copper_buckler",
+    "name": "Forge Copper Buckler",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Defense",
+    "tier": 1,
+    "duration_ticks": 45,
+    "inputs": [
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:copper_buckler",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Rivets heavy copper plating onto a braced buckler frame."
+  },
+  {
+    "id": "aetherwork:forge_iron_buckler",
+    "name": "Forge Iron Buckler",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Defense",
+    "tier": 2,
+    "duration_ticks": 55,
+    "inputs": [
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:iron_buckler",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Heavy riveted iron shield granting +40 shield and 25% damage reduction."
+  },
+  {
+    "id": "aetherwork:craft_aegis_ward_charm",
+    "name": "Craft Aegis Ward Charm",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Defense",
+    "tier": 2,
+    "duration_ticks": 75,
+    "inputs": [
+      {
+        "item_id": "aetherwork:storm_capacitor_core",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:kin_essence",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:insulated_aether_mesh",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aegis_ward_charm",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Tunes a personal kinetic shield talisman to deflect hostile Kin strikes."
+  },
+  {
+    "id": "aetherwork:craft_brass_lantern",
+    "name": "Craft Brass Storm Lantern",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Light",
+    "tier": 1,
+    "duration_ticks": 15,
+    "inputs": [
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:aether_glass",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:aether_crystal",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:brass_lantern",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Encases an illuminated Aether Crystal inside a weatherproof brass lantern."
+  },
+  {
+    "id": "aetherwork:brew_vitality_salve",
+    "name": "Brew Vitality Salve",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Consumable",
+    "tier": 1,
+    "duration_ticks": 30,
+    "inputs": [
+      {
+        "item_id": "aetherwork:frost_berry",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:storm_reed_fiber",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:vitality_salve",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Grinds frost berries with reed nectar into soothing field salves."
+  },
+  {
+    "id": "aetherwork:distill_aether_elixir",
+    "name": "Distill Aether Elixir",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Consumable",
+    "tier": 2,
+    "duration_ticks": 50,
+    "inputs": [
+      {
+        "item_id": "aetherwork:vitality_salve",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:kin_essence",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:aether_glass",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aether_elixir",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Infuses Vitality Salve with Kin Essence for rapid recovery and shielding."
+  },
+  {
+    "id": "aetherwork:craft_healing_crystal",
+    "name": "Craft Healing Crystal",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Station",
+    "tier": 2,
+    "duration_ticks": 60,
+    "inputs": [
+      {
+        "item_id": "aetherwork:aether_crystal",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:aether_orb",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:healing_crystal",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Forges a floating pink Healing Crystal with 6 Kin orb slots to restore your party."
+  },
+  {
+    "id": "aetherwork:mill_sun_wheat",
+    "name": "Mill Sun Wheat",
+    "machine_id": "aetherwork:millstone",
+    "category": "Agriculture",
+    "tier": 1,
+    "duration_ticks": 40,
+    "inputs": [
+      {
+        "item_id": "aetherwork:sun_wheat_sheaf",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:golden_flour",
+        "count": 3,
+        "chance": 1.0
+      },
+      {
+        "item_id": "aetherwork:sun_wheat_seeds",
+        "count": 1,
+        "chance": 0.5
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Grinds harvested sheaves into Golden Flour with a chance to recover seeds."
+  },
+  {
+    "id": "aetherwork:thresh_sun_wheat_seeds",
+    "name": "Thresh Sun Wheat Seeds",
+    "machine_id": "aetherwork:millstone",
+    "category": "Agriculture",
+    "tier": 1,
+    "duration_ticks": 20,
+    "inputs": [
+      {
+        "item_id": "aetherwork:sun_wheat_sheaf",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:sun_wheat_seeds",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Separates viable Sun Wheat Seeds cleanly from harvested sheaves."
+  },
+  {
+    "id": "aetherwork:compost_rich_loam",
+    "name": "Compost Rich Loam",
+    "machine_id": "aetherwork:millstone",
+    "category": "Agriculture",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:leaf_foliage",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:desert_sand",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:rich_loam",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Mulches leaves and silt into fertile irrigated farmland."
+  },
+  {
+    "id": "aetherwork:crush_slate_to_gravel",
+    "name": "Crush Slate Gravel",
+    "machine_id": "aetherwork:millstone",
+    "category": "Building",
+    "tier": 1,
+    "duration_ticks": 20,
+    "inputs": [
+      {
+        "item_id": "aetherwork:storm_slate",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:river_gravel",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Pulverizes Storm Slate blocks into coarse river gravel."
+  },
+  {
+    "id": "aetherwork:grind_gravel_to_sand",
+    "name": "Grind Silica Sand",
+    "machine_id": "aetherwork:millstone",
+    "category": "Building",
+    "tier": 1,
+    "duration_ticks": 20,
+    "inputs": [
+      {
+        "item_id": "aetherwork:river_gravel",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:desert_sand",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Grinds crushed gravel into fine silica sand for glassblowing."
+  },
+  {
+    "id": "aetherwork:spin_storm_insulation",
+    "name": "Weave Storm Insulation",
+    "machine_id": "aetherwork:loom_press",
+    "category": "Components",
+    "tier": 1,
+    "duration_ticks": 60,
+    "inputs": [
+      {
+        "item_id": "aetherwork:storm_reed_fiber",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:insulated_aether_mesh",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Compresses storm reeds into lightning-proof dielectric cloth."
+  },
+  {
+    "id": "aetherwork:shred_bamboo_fiber",
+    "name": "Shred Bamboo Fiber",
+    "machine_id": "aetherwork:loom_press",
+    "category": "Components",
+    "tier": 1,
+    "duration_ticks": 20,
+    "inputs": [
+      {
+        "item_id": "aetherwork:bamboo_culm",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:storm_reed_fiber",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Pulps fibrous Bamboo Culms into usable weaving fibers."
+  },
+  {
+    "id": "aetherwork:press_kin_ration",
+    "name": "Press Hearty Kin Treat",
+    "machine_id": "aetherwork:mixer_vat",
+    "category": "Kin Care",
+    "tier": 1,
+    "duration_ticks": 50,
+    "inputs": [
+      {
+        "item_id": "aetherwork:golden_flour",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:frost_berry",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:hearty_kin_treat",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Combines flour and Frost Berries into nourishing Kin rations."
+  },
+  {
+    "id": "aetherwork:infuse_frost_capacitor",
+    "name": "Condense Frost Capacitor",
+    "machine_id": "aetherwork:mixer_vat",
+    "category": "Power",
+    "tier": 2,
+    "duration_ticks": 55,
+    "inputs": [
+      {
+        "item_id": "aetherwork:snow_clump",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:frost_berry",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:frost_capacitor",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Binds packed snow and conductive copper for high-efficiency cooling."
+  },
+  {
+    "id": "aetherwork:seed_meadow_turf",
+    "name": "Seed Meadow Turf",
+    "machine_id": "aetherwork:mixer_vat",
+    "category": "Terrain",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:rich_loam",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:sun_wheat_seeds",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:meadow_turf",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Cultures lush meadow grass across fertile Rich Loam sod."
+  },
+  {
+    "id": "aetherwork:culture_tropical_turf",
+    "name": "Culture Tropical Turf",
+    "machine_id": "aetherwork:mixer_vat",
+    "category": "Terrain",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:rich_loam",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:bamboo_culm",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:tropical_turf",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Blends tropical shoots into vibrant jungle sod blocks."
+  },
+  {
+    "id": "aetherwork:infuse_lavender_turf",
+    "name": "Infuse Lavender Turf",
+    "machine_id": "aetherwork:mixer_vat",
+    "category": "Terrain",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:rich_loam",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:kin_essence",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:lavender_turf",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Tints meadow loam with luminous Kin essence for lavender fields."
+  },
+  {
+    "id": "aetherwork:freeze_permafrost_turf",
+    "name": "Chill Permafrost Turf",
+    "machine_id": "aetherwork:mixer_vat",
+    "category": "Terrain",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:rich_loam",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:snow_clump",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:permafrost_turf",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Compacts packed snow into frost-hardened highland turf."
+  },
+  {
+    "id": "aetherwork:soak_peat_mud",
+    "name": "Soak Bayou Peat Mud",
+    "machine_id": "aetherwork:mixer_vat",
+    "category": "Terrain",
+    "tier": 1,
+    "duration_ticks": 20,
+    "inputs": [
+      {
+        "item_id": "aetherwork:rich_loam",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:water_source",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:peat_mud",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Saturates rich loam into dark marshland peat mud."
+  },
+  {
+    "id": "aetherwork:cultivate_cavern_moss",
+    "name": "Cultivate Cavern Moss",
+    "machine_id": "aetherwork:mixer_vat",
+    "category": "Terrain",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:leaf_foliage",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:kin_essence",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:cavern_moss",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Cultures softly glowing moss mats for subterranean builds."
+  },
+  {
+    "id": "aetherwork:melt_snow_water",
+    "name": "Melt Snow Flask",
+    "machine_id": "aetherwork:mixer_vat",
+    "category": "Fluid",
+    "tier": 1,
+    "duration_ticks": 20,
+    "inputs": [
+      {
+        "item_id": "aetherwork:snow_clump",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:water_source",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Melts four packed snow clumps into fresh Aether Water Flasks."
+  },
+  {
+    "id": "aetherwork:press_cactus_water",
+    "name": "Press Cactus Water",
+    "machine_id": "aetherwork:mixer_vat",
+    "category": "Fluid",
+    "tier": 1,
+    "duration_ticks": 20,
+    "inputs": [
+      {
+        "item_id": "aetherwork:cactus_segment",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:water_source",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Extracts clean hydration from desert saguaro cactus segments."
+  },
+  {
+    "id": "aetherwork:smelt_copper_ingot",
+    "name": "Smelt Copper Ingots",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Smelting",
+    "tier": 1,
+    "duration_ticks": 35,
+    "inputs": [
+      {
+        "item_id": "aetherwork:raw_copper",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:aether_coal",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Smelts raw copper ore with Aether Coal into conductive Copper Ingots."
+  },
+  {
+    "id": "aetherwork:smelt_zinc_ingot",
+    "name": "Smelt Zinc Ingots",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Smelting",
+    "tier": 1,
+    "duration_ticks": 35,
+    "inputs": [
+      {
+        "item_id": "aetherwork:raw_zinc",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:aether_coal",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:zinc_ingot",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Refines pale raw zinc ore into bright Zinc Ingots."
+  },
+  {
+    "id": "aetherwork:alloy_brass_ingot",
+    "name": "Alloy Brass Ingots",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Smelting",
+    "tier": 1,
+    "duration_ticks": 40,
+    "inputs": [
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:zinc_ingot",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:aether_coal",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:brass_ingot",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Fuses copper and zinc in an electric arc into corrosion-proof Brass Ingots."
+  },
+  {
+    "id": "aetherwork:smelt_iron_ingot",
+    "name": "Smelt Iron Ingots",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Smelting",
+    "tier": 2,
+    "duration_ticks": 45,
+    "inputs": [
+      {
+        "item_id": "aetherwork:raw_iron",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:aether_coal",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Reduces hematite iron ore into tough forged Iron Ingots."
+  },
+  {
+    "id": "aetherwork:smelt_gold_ingot",
+    "name": "Smelt Gold Ingots",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Smelting",
+    "tier": 2,
+    "duration_ticks": 55,
+    "inputs": [
+      {
+        "item_id": "aetherwork:raw_gold",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:aether_coal",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:gold_ingot",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Purifies raw gold nuggets into gleaming conductive Gold Ingots."
+  },
+  {
+    "id": "aetherwork:smelt_aetherium_ingot",
+    "name": "Smelt Aetherium Ingots",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Smelting",
+    "tier": 3,
+    "duration_ticks": 70,
+    "inputs": [
+      {
+        "item_id": "aetherwork:aetherium_shard",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:aether_crystal",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:gold_ingot",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aetherium_ingot",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Stabilizes volatile Aetherium Shards in molten gold and crystal."
+  },
+  {
+    "id": "aetherwork:kiln_aether_coal",
+    "name": "Kiln Aether Charcoal",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Smelting",
+    "tier": 1,
+    "duration_ticks": 30,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_log",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aether_coal",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Carbonizes felled Timber Logs into high-energy Aether Coal fuel."
+  },
+  {
+    "id": "aetherwork:smelt_aether_glass",
+    "name": "Smelt Aether Glass",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Building",
+    "tier": 1,
+    "duration_ticks": 45,
+    "inputs": [
+      {
+        "item_id": "aetherwork:desert_sand",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aether_glass",
+        "count": 4,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Fuses sunbaked silica sand in an electric arc into clear Aether Glass."
+  },
+  {
+    "id": "aetherwork:smelt_red_sand_glass",
+    "name": "Smelt Mesa Glass",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Building",
+    "tier": 1,
+    "duration_ticks": 45,
+    "inputs": [
+      {
+        "item_id": "aetherwork:red_sand",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aether_glass",
+        "count": 4,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Refines iron-rich red mesa sand into translucent Aether Glass panes."
+  },
+  {
+    "id": "aetherwork:kiln_volcanic_basalt",
+    "name": "Kiln Volcanic Basalt",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Building",
+    "tier": 1,
+    "duration_ticks": 35,
+    "inputs": [
+      {
+        "item_id": "aetherwork:storm_slate",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:aether_coal",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:volcanic_basalt",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Fires dense Storm Slate at high temperature into dark Volcanic Basalt."
+  },
+  {
+    "id": "aetherwork:crystallize_aether_crystal",
+    "name": "Crystallize Aether Crystal",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Components",
+    "tier": 2,
+    "duration_ticks": 65,
+    "inputs": [
+      {
+        "item_id": "aetherwork:aetherium_shard",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:aether_glass",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aether_crystal",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Grows a luminous resonant Aether Crystal inside fused glass."
+  },
+  {
+    "id": "aetherwork:polish_solar_prism",
+    "name": "Polish Solar Prism",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Components",
+    "tier": 2,
+    "duration_ticks": 65,
+    "inputs": [
+      {
+        "item_id": "aetherwork:aether_glass",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:solar_prism",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Shapes annealed Aether Glass into a high-gain optical prism."
+  },
+  {
+    "id": "aetherwork:refine_aether_capacitor_core",
+    "name": "Refine Storm Capacitor Core",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Power",
+    "tier": 2,
+    "duration_ticks": 100,
+    "inputs": [
+      {
+        "item_id": "aetherwork:insulated_aether_mesh",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:storm_capacitor_core",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Sinters insulated mesh and copper bars into a storm-grade capacitor."
+  },
+  {
+    "id": "aetherwork:forge_aether_blade",
+    "name": "Forge Aether Blade",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Combat",
+    "tier": 3,
+    "duration_ticks": 85,
+    "inputs": [
+      {
+        "item_id": "aetherwork:iron_broadsword",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:aetherium_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:storm_capacitor_core",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:kin_essence",
+        "count": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aether_blade",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Arc-welds luminous Aetherium edges onto a storm-capacitive blade."
+  },
+  {
+    "id": "aetherwork:craft_wood_chest",
+    "name": "Timber Chest",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Storage",
+    "tier": 1,
+    "duration_ticks": 1,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 8
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:wood_chest",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Joinery chest holding 27 stacks. Can be upgraded in-place to higher tiers."
+  },
+  {
+    "id": "aetherwork:craft_copper_chest",
+    "name": "Copper Chest",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Storage",
+    "tier": 1,
+    "duration_ticks": 1,
+    "inputs": [
+      {
+        "item_id": "aetherwork:wood_chest",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:copper_chest",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Reinforces a Timber Chest with copper plates for 36 storage slots."
+  },
+  {
+    "id": "aetherwork:craft_iron_chest",
+    "name": "Iron Chest",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Storage",
+    "tier": 2,
+    "duration_ticks": 1,
+    "inputs": [
+      {
+        "item_id": "aetherwork:copper_chest",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:iron_chest",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Upgrades a Copper Chest with forged iron for 45 storage slots."
+  },
+  {
+    "id": "aetherwork:craft_brass_chest",
+    "name": "Brass Chest",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Storage",
+    "tier": 2,
+    "duration_ticks": 1,
+    "inputs": [
+      {
+        "item_id": "aetherwork:iron_chest",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:brass_ingot",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:brass_chest",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Upgrades an Iron Chest with clockwork brass plating for 54 storage slots."
+  },
+  {
+    "id": "aetherwork:craft_aetherium_chest",
+    "name": "Aetherium Vault",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Storage",
+    "tier": 3,
+    "duration_ticks": 1,
+    "inputs": [
+      {
+        "item_id": "aetherwork:brass_chest",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:aetherium_ingot",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aetherium_chest",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Infuses a Brass Chest with Aetherium for 63 luminous storage slots."
+  },
+  {
+    "id": "aetherwork:craft_copper_chest_upgrade",
+    "name": "Copper Chest Upgrade",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Storage",
+    "tier": 1,
+    "duration_ticks": 1,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:copper_chest_upgrade",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Kit to upgrade a placed Timber Chest to Copper in-place."
+  },
+  {
+    "id": "aetherwork:craft_iron_chest_upgrade",
+    "name": "Iron Chest Upgrade",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Storage",
+    "tier": 2,
+    "duration_ticks": 1,
+    "inputs": [
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:iron_chest_upgrade",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Kit to upgrade a placed Copper Chest to Iron in-place."
+  },
+  {
+    "id": "aetherwork:craft_brass_chest_upgrade",
+    "name": "Brass Chest Upgrade",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Storage",
+    "tier": 2,
+    "duration_ticks": 1,
+    "inputs": [
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:brass_ingot",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:brass_chest_upgrade",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Kit to upgrade a placed Iron Chest to Brass in-place."
+  },
+  {
+    "id": "aetherwork:craft_aetherium_chest_upgrade",
+    "name": "Aetherium Chest Upgrade",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Storage",
+    "tier": 3,
+    "duration_ticks": 1,
+    "inputs": [
+      {
+        "item_id": "aetherwork:brass_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:aetherium_ingot",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:aetherium_chest_upgrade",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Kit to upgrade a placed Brass Chest to an Aetherium Vault in-place."
+  },
+  {
+    "id": "aetherwork:knead_dough",
+    "name": "Knead Bread Dough",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Food",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:golden_flour",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:dough",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Kneads milled Golden Flour into ready-to-bake Bread Dough."
+  },
+  {
+    "id": "aetherwork:mix_bread_dough",
+    "name": "Mix Bread Dough",
+    "machine_id": "aetherwork:mixer_vat",
+    "category": "Food",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:golden_flour",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:water_source",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:dough",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Hydrates milled Golden Flour into two loaves' worth of Bread Dough."
+  },
+  {
+    "id": "aetherwork:bake_bread",
+    "name": "Bake Bread",
+    "machine_id": "aetherwork:arc_smelter",
+    "category": "Food",
+    "tier": 1,
+    "duration_ticks": 25,
+    "inputs": [
+      {
+        "item_id": "aetherwork:dough",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:aether_coal",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:bread",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Bakes kneaded Bread Dough into warm, crusty loaves of Bread."
+  },
+  {
+    "id": "aetherwork:craft_shaft",
+    "name": "Turn Drive Axles",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:shaft",
+        "count": 4,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Turns forged iron into four straight Drive Axles for kinetic transmission."
+  },
+  {
+    "id": "aetherwork:craft_cogwheel",
+    "name": "Assemble Clockwork Pinions",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:shaft",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:cogwheel",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Mounts toothed timber gear rings onto an iron Drive Axle."
+  },
+  {
+    "id": "aetherwork:craft_large_cogwheel",
+    "name": "Assemble Large Pinion",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:shaft",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:large_cogwheel",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Builds a wide-diameter pinion to step rotational speed up or down 2:1."
+  },
+  {
+    "id": "aetherwork:craft_gearbox",
+    "name": "Assemble Bevel Junction",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:cogwheel",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:gearbox",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Redirects rotational power 90 degrees across horizontal or vertical axes."
+  },
+  {
+    "id": "aetherwork:craft_clutch",
+    "name": "Assemble Torque Coupler",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:shaft",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:clutch",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Engages or disconnects downstream kinetic lines on demand."
+  },
+  {
+    "id": "aetherwork:craft_gearshift",
+    "name": "Assemble Phase Reverser",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:cogwheel",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:gearshift",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Inverts rotational direction along a kinetic axle when toggled."
+  },
+  {
+    "id": "aetherwork:craft_mechanical_belt",
+    "name": "Weave Conveyor Belts",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:storm_reed_fiber",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:shaft",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:mechanical_belt",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Links two aligned Drive Axles to transmit rotation and transport items."
+  },
+  {
+    "id": "aetherwork:craft_conveyor_lift",
+    "name": "Assemble Conveyor Lift",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:storm_reed_fiber",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:shaft",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:conveyor_lift",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Vertical conveyor column (2-20 blocks) that lifts or lowers items using KU."
+  },
+  {
+    "id": "aetherwork:craft_chute",
+    "name": "Forge Drop Hoppers",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:chute",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Feeds items vertically between belts, machines, and storage."
+  },
+  {
+    "id": "aetherwork:craft_funnel",
+    "name": "Craft Brass Funnels",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:brass_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:storm_reed_fiber",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:funnel",
+        "count": 2,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Transfers items cleanly onto or off of Conveyor Belts."
+  },
+  {
+    "id": "aetherwork:craft_mechanical_saw",
+    "name": "Assemble Rotary Saw",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 3
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:shaft",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:mechanical_saw",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Drives a high-speed toothed blade for milling timber logs into planks."
+  },
+  {
+    "id": "aetherwork:craft_encased_fan",
+    "name": "Assemble Bellows Blower",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:timber_plank",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:shaft",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:encased_fan",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Drives an encased impeller for bulk washing, baking, and smelting."
+  },
+  {
+    "id": "aetherwork:craft_steam_boiler",
+    "name": "Assemble Steam Boiler",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Kinetic",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:copper_ingot",
+        "count": 4
+      },
+      {
+        "item_id": "aetherwork:iron_ingot",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:steam_boiler",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Boils water over fuel to supply high-capacity rotational Kinetic Units."
+  },
+  {
+    "id": "aetherwork:craft_copper_dynamo",
+    "name": "Assemble Kinetic Dynamo",
+    "machine_id": "aetherwork:field_bench",
+    "category": "Power",
+    "tier": 1,
+    "duration_ticks": 0,
+    "inputs": [
+      {
+        "item_id": "aetherwork:copper_coil_block",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:brass_gear",
+        "count": 2
+      },
+      {
+        "item_id": "aetherwork:brass_casing",
+        "count": 1
+      },
+      {
+        "item_id": "aetherwork:shaft",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item_id": "aetherwork:copper_dynamo",
+        "count": 1,
+        "chance": 1.0
+      }
+    ],
+    "unlocked_by_default": true,
+    "description": "Converts rotational Kinetic Units into electrical wattage for your grid."
+  }
+]
